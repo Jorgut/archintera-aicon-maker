@@ -1,0 +1,4 @@
+interface:
+  default_prompt: 生成一个太阳图标的 JSON 配置
+  display_name: ArchIntera Icon Maker
+  short_description: 图标 JSON Prompt 构造专家，生成符合模板的 icon 节点 JSON

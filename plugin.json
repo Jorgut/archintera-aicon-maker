@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "@Jorgutyn"
+  },
+  "description": "图标 JSON Prompt 构造专家，生成符合模板的 icon 节点 JSON",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "skills"
+        ],
+        "category": "Productivity",
+        "composerIcon": "./assets/gpt-icon.png",
+        "defaultPrompt": [
+          "生成一个太阳图标的 JSON 配置",
+          "为 AI 芯片设计图标 JSON",
+          "构造一组天气图标的 JSON"
+        ],
+        "developerName": "@Jorgutyn",
+        "displayName": "ArchIntera Icon Maker",
+        "logo": "./assets/gpt-icon.png",
+        "longDescription": "图标 JSON Prompt 构造专家，生成符合模板的 icon 节点 JSON",
+        "shortDescription": "图标 JSON Prompt 构造专家，生成符合模板的 icon 节点 JSON"
+      }
+    }
+  },
+  "name": "gpt-11545649854ec7d70aecaf18919fac04",
+  "version": "0.6.0"
+}

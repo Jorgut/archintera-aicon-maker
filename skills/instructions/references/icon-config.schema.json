@@ -1,0 +1,530 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ArchIntera Icon Maker v0.6 configuration",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "icon": {
+          "$ref": "#/$defs/icon"
+        }
+      },
+      "required": [
+        "icon"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "icon_set": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "shared": {
+              "$ref": "#/$defs/shared"
+            },
+            "icons": {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "$ref": "#/$defs/item"
+              }
+            }
+          },
+          "required": [
+            "name",
+            "shared",
+            "icons"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "icon_set"
+      ],
+      "additionalProperties": false
+    }
+  ],
+  "$defs": {
+    "icon": {
+      "type": "object",
+      "properties": {
+        "style": {
+          "type": "string",
+          "minLength": 1
+        },
+        "perspective": {
+          "type": "string",
+          "minLength": 1
+        },
+        "centered": {
+          "type": "boolean"
+        },
+        "scale": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 1
+        },
+        "background": {
+          "type": "object",
+          "properties": {
+            "color": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "minLength": 1
+            },
+            "gradient": {
+              "type": "boolean"
+            },
+            "padding": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "color",
+            "type",
+            "gradient",
+            "padding"
+          ],
+          "additionalProperties": false
+        },
+        "dimensions": {
+          "type": "object",
+          "properties": {
+            "canvas_width": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "canvas_height": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "icon_width_ratio": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 1
+            },
+            "icon_height_ratio": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 1
+            }
+          },
+          "required": [
+            "canvas_width",
+            "canvas_height",
+            "icon_width_ratio",
+            "icon_height_ratio"
+          ],
+          "additionalProperties": false
+        },
+        "lighting": {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "minLength": 1
+            },
+            "direction": {
+              "type": "string",
+              "minLength": 1
+            },
+            "shadow": {
+              "type": "object",
+              "properties": {
+                "enabled": {
+                  "type": "boolean"
+                },
+                "type": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "opacity": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "angle": {
+                  "type": "number",
+                  "minimum": 0,
+                  "exclusiveMaximum": 360
+                }
+              },
+              "required": [
+                "enabled",
+                "type",
+                "opacity",
+                "angle"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "type",
+            "direction",
+            "shadow"
+          ],
+          "additionalProperties": false
+        },
+        "materials": {
+          "type": "object",
+          "properties": {
+            "body": {
+              "type": "string",
+              "minLength": 1
+            },
+            "accent": {
+              "type": "string",
+              "minLength": 1
+            },
+            "secondary": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "body",
+            "accent",
+            "secondary"
+          ],
+          "additionalProperties": false
+        },
+        "type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "inspiration": {
+          "type": "string",
+          "minLength": 1
+        },
+        "colors": {
+          "type": "object",
+          "properties": {
+            "body_main": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "accent": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "details": {
+              "type": "object",
+              "properties": {
+                "secondary": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "shadow_base": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                }
+              },
+              "required": [
+                "secondary",
+                "shadow_base"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "body_main",
+            "accent",
+            "details"
+          ],
+          "additionalProperties": false
+        },
+        "details": {
+          "type": "object",
+          "properties": {
+            "primary_feature": {
+              "type": "boolean"
+            },
+            "secondary_feature": {
+              "type": "boolean"
+            },
+            "cord_visible": {
+              "type": "boolean"
+            },
+            "texture": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "primary_feature",
+            "secondary_feature",
+            "cord_visible",
+            "texture"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "style",
+        "perspective",
+        "centered",
+        "scale",
+        "background",
+        "dimensions",
+        "lighting",
+        "materials",
+        "type",
+        "inspiration",
+        "colors",
+        "details"
+      ],
+      "additionalProperties": false
+    },
+    "shared": {
+      "type": "object",
+      "properties": {
+        "style": {
+          "type": "string",
+          "minLength": 1
+        },
+        "perspective": {
+          "type": "string",
+          "minLength": 1
+        },
+        "centered": {
+          "type": "boolean"
+        },
+        "scale": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 1
+        },
+        "background": {
+          "type": "object",
+          "properties": {
+            "color": {
+              "type": "string",
+              "minLength": 1
+            },
+            "type": {
+              "type": "string",
+              "minLength": 1
+            },
+            "gradient": {
+              "type": "boolean"
+            },
+            "padding": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "color",
+            "type",
+            "gradient",
+            "padding"
+          ],
+          "additionalProperties": false
+        },
+        "dimensions": {
+          "type": "object",
+          "properties": {
+            "canvas_width": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "canvas_height": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "icon_width_ratio": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 1
+            },
+            "icon_height_ratio": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 1
+            }
+          },
+          "required": [
+            "canvas_width",
+            "canvas_height",
+            "icon_width_ratio",
+            "icon_height_ratio"
+          ],
+          "additionalProperties": false
+        },
+        "lighting": {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "minLength": 1
+            },
+            "direction": {
+              "type": "string",
+              "minLength": 1
+            },
+            "shadow": {
+              "type": "object",
+              "properties": {
+                "enabled": {
+                  "type": "boolean"
+                },
+                "type": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "opacity": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "angle": {
+                  "type": "number",
+                  "minimum": 0,
+                  "exclusiveMaximum": 360
+                }
+              },
+              "required": [
+                "enabled",
+                "type",
+                "opacity",
+                "angle"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "type",
+            "direction",
+            "shadow"
+          ],
+          "additionalProperties": false
+        },
+        "materials": {
+          "type": "object",
+          "properties": {
+            "body": {
+              "type": "string",
+              "minLength": 1
+            },
+            "accent": {
+              "type": "string",
+              "minLength": 1
+            },
+            "secondary": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "body",
+            "accent",
+            "secondary"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "style",
+        "perspective",
+        "centered",
+        "scale",
+        "background",
+        "dimensions",
+        "lighting",
+        "materials"
+      ],
+      "additionalProperties": false
+    },
+    "item": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "inspiration": {
+          "type": "string",
+          "minLength": 1
+        },
+        "colors": {
+          "type": "object",
+          "properties": {
+            "body_main": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "accent": {
+              "type": "string",
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            },
+            "details": {
+              "type": "object",
+              "properties": {
+                "secondary": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                },
+                "shadow_base": {
+                  "type": "string",
+                  "pattern": "^#[0-9a-fA-F]{6}$"
+                }
+              },
+              "required": [
+                "secondary",
+                "shadow_base"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "body_main",
+            "accent",
+            "details"
+          ],
+          "additionalProperties": false
+        },
+        "details": {
+          "type": "object",
+          "properties": {
+            "primary_feature": {
+              "type": "boolean"
+            },
+            "secondary_feature": {
+              "type": "boolean"
+            },
+            "cord_visible": {
+              "type": "boolean"
+            },
+            "texture": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "primary_feature",
+            "secondary_feature",
+            "cord_visible",
+            "texture"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "type",
+        "inspiration",
+        "colors",
+        "details"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

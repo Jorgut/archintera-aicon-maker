@@ -1,0 +1,94 @@
+{
+  "icon_set": {
+    "name": "NITELAH Sleep",
+    "shared": {
+      "style": "flat 3D",
+      "perspective": "front-facing, orthographic",
+      "centered": true,
+      "scale": 0.75,
+      "background": {
+        "color": "transparent",
+        "type": "transparent",
+        "gradient": false,
+        "padding": "medium"
+      },
+      "dimensions": {
+        "canvas_width": 1024,
+        "canvas_height": 1024,
+        "icon_width_ratio": 0.75,
+        "icon_height_ratio": 0.75
+      },
+      "lighting": {
+        "type": "soft directional",
+        "direction": "top-right",
+        "shadow": {
+          "enabled": true,
+          "type": "soft",
+          "opacity": 0.2,
+          "angle": 45
+        }
+      },
+      "materials": {
+        "body": "matte molded resin",
+        "accent": "satin molded resin",
+        "secondary": "satin molded resin bevel"
+      }
+    },
+    "icons": [
+      {
+        "type": "sun",
+        "inspiration": "Circular golden disc with eight evenly spaced capsule rays separated by a clear gap.",
+        "colors": {
+          "body_main": "#FFC947",
+          "accent": "#FFAD26",
+          "details": {
+            "secondary": "#FFE7A3",
+            "shadow_base": "#C96D16"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "moon",
+        "inspiration": "One silver-blue waxing crescent with a generous inner opening facing upper right and gently rounded tips.",
+        "colors": {
+          "body_main": "#ADBEEA",
+          "accent": "#8299D1",
+          "details": {
+            "secondary": "#DEE8FF",
+            "shadow_base": "#515F95"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": false,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "sleep",
+        "inspiration": "A compact muted-purple sleep mask with two rounded lobes, a shallow nose notch, and a pair of small embossed closed-eye arcs.",
+        "colors": {
+          "body_main": "#AD99CD",
+          "accent": "#9279B6",
+          "details": {
+            "secondary": "#E6DCF6",
+            "shadow_base": "#634F80"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      }
+    ]
+  }
+}
