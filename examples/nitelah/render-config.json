@@ -1,0 +1,94 @@
+{
+  "icon_set": {
+    "name": "NITELAH · Sleep and Wake",
+    "shared": {
+      "style": "flat 3D",
+      "perspective": "front-facing, orthographic",
+      "centered": true,
+      "scale": 0.72,
+      "background": {
+        "color": "transparent",
+        "type": "transparent",
+        "gradient": false,
+        "padding": "medium"
+      },
+      "dimensions": {
+        "canvas_width": 1024,
+        "canvas_height": 1024,
+        "icon_width_ratio": 0.72,
+        "icon_height_ratio": 0.72
+      },
+      "lighting": {
+        "type": "soft directional",
+        "direction": "top-right",
+        "shadow": {
+          "enabled": true,
+          "type": "soft",
+          "opacity": 0.12,
+          "angle": 45
+        }
+      },
+      "materials": {
+        "body": "matte molded resin with shallow rounded bevels",
+        "accent": "satin molded resin",
+        "secondary": "shallow molded resin relief"
+      }
+    },
+    "icons": [
+      {
+        "type": "sun",
+        "inspiration": "Wake cue. A warm circular sun disc with six short capsule rays and evenly open gaps.",
+        "colors": {
+          "body_main": "#FFC947",
+          "accent": "#FFAD26",
+          "details": {
+            "secondary": "#FFE7A3",
+            "shadow_base": "#C96D16"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Fine matte resin grain, low relief and one soft upper-right bevel highlight."
+        }
+      },
+      {
+        "type": "moon",
+        "inspiration": "Wind-down cue. One periwinkle crescent with a wide inner opening facing upper right and blunt rounded tips.",
+        "colors": {
+          "body_main": "#ADBEEA",
+          "accent": "#8299D1",
+          "details": {
+            "secondary": "#DEE8FF",
+            "shadow_base": "#515F95"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": false,
+          "cord_visible": false,
+          "texture": "Fine matte resin grain, low relief and one soft upper-right bevel highlight."
+        }
+      },
+      {
+        "type": "sleep",
+        "inspiration": "Sleep mode. A soft plum mask with two lobes, a broad nose notch, and two lightly embossed closed-eye arcs. No strap.",
+        "colors": {
+          "body_main": "#AD99CD",
+          "accent": "#9279B6",
+          "details": {
+            "secondary": "#E6DCF6",
+            "shadow_base": "#634F80"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Fine matte resin grain, low relief and one soft upper-right bevel highlight."
+        }
+      }
+    ]
+  }
+}

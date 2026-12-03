@@ -1,0 +1,4 @@
+interface:
+  display_name: "ALTN SVG Design"
+  short_description: "Create editable SVG interface icons and size variants"
+  default_prompt: "Use $altn-svg-design to draw a matched set of editable icon SVGs in 24 px and 16 px."

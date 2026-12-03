@@ -1,5 +1,5 @@
 ---
-description: Generate validated JSON prompts for single icons or visually consistent icon sets. Use for ArchIntera Icon Maker, app icon families, and requests for icon JSON configuration.
+description: Generate JSON image-generation configurations for a single icon or a consistent icon set. Use when the user requests icon JSON, a schema-compatible configuration, or repeatable generation settings for rendered icons.
 name: instructions
 ---
 

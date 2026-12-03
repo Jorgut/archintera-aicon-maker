@@ -1,16 +1,60 @@
 # ArchIntera Icon Maker
 
-Generate reusable JSON configurations for a single icon or a visually consistent icon set. Pass the configuration to an image generator to render the icon.
+为同一个图标需求交付两类成果。用 **ALTN SVG Design** 生成可编辑的界面图标，用 **JSON Icon Maker** 生成可复用的图像生成配置。
 
-## v0.6.0 baseline
+| 工作流 | 适用场景 | 交付物 |
+| --- | --- | --- |
+| [ALTN SVG Design](skills/altn-svg-design/SKILL.md) | 界面图标、矢量规范、像素尺寸适配 | 可编辑 SVG、尺寸与描边说明、可选预览 |
+| [JSON Icon Maker](skills/instructions/SKILL.md) | 单枚图标或成套 3D、拟物图标的出图配置 | 单枚 `icon` 或成套 `icon_set` JSON |
 
-- [Skill instructions](skills/instructions/SKILL.md)
-- [JSON Schema](skills/instructions/references/icon-config.schema.json)
-- [Single sun icon example](skills/instructions/examples/sun.json)
-- [NITELAH icon-set example](skills/instructions/examples/nitelah-sleep.json)
+## 看一个完整案例
 
-The icon set shares canvas, perspective, lighting, and materials. Each icon defines its own silhouette, palette, and details.
+### NITELAH · 可编辑的界面图标
 
-## Next release
+太阳、月牙和眼罩分别表示起床、准备入睡和睡眠模式。每枚都有 24 px 母版和单独调整的 16 px 版。预览包含放大检视与深浅背景下的实际像素尺寸。
 
-Add automated schema and icon-set checks, then compare independently rendered examples at interface sizes. Keep the single-icon JSON format compatible. Submission to the public ChatGPT and Codex plugin directory follows a separate review and publication process.
+![NITELAH editable SVG icons at 24 and 16 px on light and dark backgrounds](examples/nitelah/svg-preview.png)
+
+- [24 px SVG 母版](skills/altn-svg-design/assets/nitelah/24px) · [16 px SVG 版](skills/altn-svg-design/assets/nitelah/16px)
+- 24 px 使用 2 px 线宽，16 px 使用 1.5 px 线宽。16 px 的太阳减少光线，眼罩省去眼睑线。SVG 使用 `currentColor` 跟随界面颜色。
+
+### NITELAH · 成套出图配置
+
+同样的三个状态用于产品介绍图。图标共用画布、视角、材质和光照，逐枚描述轮廓和配色。样张用于比较成套效果。图像生成器按其支持的输入格式接收配置或根据配置编写的提示。
+
+![NITELAH 3D concept preview with a warm sun, periwinkle crescent and plum sleep mask](examples/nitelah/3d-preview.webp)
+
+- [这张样图的配置](examples/nitelah/render-config.json) · [原始 NITELAH 图标组](skills/instructions/examples/nitelah-sleep.json)
+- [单枚太阳 JSON](skills/instructions/examples/sun.json) · [JSON Schema](skills/instructions/references/icon-config.schema.json)
+- 单枚使用 `{"icon": {...}}`。成套使用 `{"icon_set": {"name":"…", "shared":{...}, "icons":[...]}}`。逐枚生成时，把对应图标的字段与 `shared` 合并后放进 `icon`。
+
+## 如何使用
+
+### 直接使用示例
+
+打开上面的 SVG 目录，将文件导入 Figma 或直接用于网页和应用界面。出图时，打开 JSON 示例并按 [JSON Schema](skills/instructions/references/icon-config.schema.json) 核对配置。若你的图像生成器接收文本提示，将轮廓、色彩、材质和光照字段转为提示。
+
+### 在 Codex 项目中安装
+
+下载或克隆仓库，将下列命令中的首行路径替换为你的下载位置。先进入需要使用这两个 Skill 的目标项目。如目标目录已存在，先检查现有版本再决定是否替换。
+
+```sh
+icon_maker_source=/absolute/path/to/JSON-icon-maker
+mkdir -p .agents/skills
+cp -R "$icon_maker_source/skills/altn-svg-design" .agents/skills/
+cp -R "$icon_maker_source/skills/instructions" .agents/skills/
+```
+
+在目标项目开启新会话，选择 **ALTN SVG Design** 或 **ArchIntera Icon Maker**，也可以直接用明确的交付要求发任务。
+
+- **SVG**「为 NITELAH 制作起床、准备入睡、睡眠模式三枚界面图标。交付 24 px 和 16 px 的可编辑 SVG，并附深浅背景预览。」
+- **JSON**「为同一组三枚图标输出 `icon_set` JSON。共用正视正交视角、哑光树脂、右上柔光和透明背景。」
+- **两种都要**「先做 16 px 和 24 px SVG，再按确认的轮廓与配色输出一份 3D 图标组出图配置。」
+
+安装目录参考 [OpenAI Codex 安装说明](https://developers.openai.com/api/reference/cli#use-the-cli-from-a-coding-agent)。
+
+## English quick start
+
+**ALTN SVG Design** produces editable vector icons. Open the [24 px](skills/altn-svg-design/assets/nitelah/24px) and [16 px](skills/altn-svg-design/assets/nitelah/16px) examples for size-specific artwork. **JSON Icon Maker** produces reusable settings for image generators. Use the [single-icon example](skills/instructions/examples/sun.json), [NITELAH render configuration](examples/nitelah/render-config.json), and [JSON Schema](skills/instructions/references/icon-config.schema.json) to start a set.
+
+To use the workflows in Codex, copy both skill directories into the target project's `.agents/skills/` as shown above and open a new session. Ask for editable SVGs, image-generation JSON, or both for the same icon set.

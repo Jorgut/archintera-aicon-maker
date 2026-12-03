@@ -6,19 +6,19 @@
     "category": "Productivity",
     "composerIcon": "./assets/gpt-icon.png",
     "defaultPrompt": [
-      "\u751f\u6210\u4e00\u4e2a\u592a\u9633\u56fe\u6807\u7684 JSON \u914d\u7f6e",
-      "\u4e3a AI \u82af\u7247\u8bbe\u8ba1\u56fe\u6807 JSON",
-      "\u6784\u9020\u4e00\u7ec4\u5929\u6c14\u56fe\u6807\u7684 JSON"
+      "生成一个太阳图标的 JSON 配置",
+      "为 AI 芯片设计图标 JSON",
+      "构造一组天气图标的 JSON"
     ],
     "developerName": "@Jorgutyn",
     "displayName": "ArchIntera Icon Maker",
     "logo": "./assets/gpt-icon.png",
-    "longDescription": "\u56fe\u6807 JSON Prompt \u6784\u9020\u4e13\u5bb6\uff0c\u751f\u6210\u7b26\u5408\u6a21\u677f\u7684 icon \u8282\u70b9 JSON",
-    "shortDescription": "\u56fe\u6807 JSON Prompt \u6784\u9020\u4e13\u5bb6\uff0c\u751f\u6210\u7b26\u5408\u6a21\u677f\u7684 icon \u8282\u70b9 JSON"
+    "longDescription": "生成可编辑 SVG 界面图标和可校验的图标出图 JSON。",
+    "shortDescription": "可编辑 SVG 与图标 JSON"
   },
   "name": "gpt-11545649854ec7d70aecaf18919fac04",
-  "version": "0.6.0",
-  "description": "\u56fe\u6807 JSON Prompt \u6784\u9020\u4e13\u5bb6\uff0c\u751f\u6210\u7b26\u5408\u6a21\u677f\u7684 icon \u8282\u70b9 JSON",
+  "version": "0.7.0",
+  "description": "生成可编辑 SVG 界面图标和可校验的图标出图 JSON。",
   "author": {
     "name": "@Jorgutyn"
   },
