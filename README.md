@@ -1,8 +1,8 @@
 # Aicon Maker by ArchIntera
 
-<img src="assets/aicon-maker.webp" alt="Aicon Maker transparent frosted-glass tile with cyan braces and a Bézier curve" width="144">
+<img src="assets/aicon-maker.webp" alt="Aicon Maker graphite tile on a transparent background with cyan braces and a Bézier curve" width="144">
 
-项目图标采用半透明磨砂玻璃底座与青色符号。大括号代表 JSON 出图配置，中间带锚点的曲线代表可编辑 SVG。
+项目图标采用深石墨底座和青色符号，底座外保持透明。大括号代表 JSON 出图配置，中间带锚点的曲线代表可编辑 SVG。
 
 为同一个图标需求交付两类成果。用 **ALTN SVG Design** 生成可编辑的界面图标，用 **JSON Icon Maker** 生成可复用的图像生成配置。
 
