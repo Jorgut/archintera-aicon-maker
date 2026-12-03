@@ -1,4 +1,8 @@
-# ArchIntera Icon Maker
+# Aicon Maker by ArchIntera
+
+<img src="assets/aicon-maker.webp" alt="Aicon Maker project icon with cyan JSON braces and a Bézier curve" width="144">
+
+项目图标沿用深石墨底座与青色高光。大括号代表 JSON 出图配置，中间带锚点的曲线代表可编辑 SVG。
 
 为同一个图标需求交付两类成果。用 **ALTN SVG Design** 生成可编辑的界面图标，用 **JSON Icon Maker** 生成可复用的图像生成配置。
 
@@ -39,7 +43,7 @@
 下载或克隆仓库，将下列命令中的首行路径替换为你的下载位置。先进入需要使用这两个 Skill 的目标项目。如目标目录已存在，先检查现有版本再决定是否替换。
 
 ```sh
-icon_maker_source=/absolute/path/to/JSON-icon-maker
+icon_maker_source=/absolute/path/to/archintera-aicon-maker
 mkdir -p .agents/skills
 cp -R "$icon_maker_source/skills/altn-svg-design" .agents/skills/
 cp -R "$icon_maker_source/skills/instructions" .agents/skills/
