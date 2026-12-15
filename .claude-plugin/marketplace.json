@@ -1,0 +1,13 @@
+{
+  "name": "archintera",
+  "owner": {
+    "name": "@Jorgutyn"
+  },
+  "plugins": [
+    {
+      "name": "archintera-aicon-maker",
+      "source": "./",
+      "description": "Editable SVG icon design matched to your existing library, audited before delivery, plus JSON/3D render configs for the same set."
+    }
+  ]
+}

@@ -1,5 +1,42 @@
 # Aicon Maker by ArchIntera
 
+**One icon brief, two deliverables:** editable SVG interface icons — matched to the
+icon library already in your project and audited before delivery — and a reusable
+JSON render config for the same set as 3D / skeuomorphic artwork. Most icon skills
+stop at the vector; this one carries the same silhouettes into rendered product art.
+
+## Install (one line)
+
+```sh
+npx skills add Jorgut/archintera-aicon-maker
+# or, from a clone, into the current project:
+sh install.sh all        # codex (.agents) + claude (.claude) + cursor (.cursor)
+```
+
+## How it works
+
+1. **Scan first.** `python3 tools/icon_audit.py <project> --profile` detects installed
+   libraries (Lucide, Heroicons, Radix, Material, Phosphor, Tabler, Iconify) and
+   infers your dominant grid, stroke, cap and join from neighbouring SVGs.
+   Existing icons are reused; only the missing ones are drawn, to match.
+2. **Draw per size.** 24 px master (2 px stroke) and a separately simplified 16 px
+   variant (1.5 px) — details are removed, not just scaled. `currentColor`,
+   transparent cutouts, filled/active states derived from the outline master.
+3. **Audit before delivery.** `python3 tools/icon_audit.py <dir> --gallery gallery.html`
+   — zero-dependency Python: viewBox, per-grid stroke consistency, hard-coded
+   white/black (dark-mode white blocks), duplicate ids, embedded rasters, plus a
+   light/dark gallery with a squint-blur toggle. Exit code gates CI.
+4. **Same set, rendered.** The JSON Icon Maker turns the confirmed silhouettes into a
+   schema-validated `icon` / `icon_set` config — shared canvas, material, light —
+   for 3D product artwork. This is the part vector-only skills do not have.
+
+## Case: NITELAH
+
+Sun / crescent / sleep-mask state icons, each at 24 px and 16 px, plus the matching
+3D render config — details and files below.
+
+---
+
 <img src="assets/aicon-maker.webp" alt="Aicon Maker graphite tile on a transparent background with cyan braces and a Bézier curve" width="144">
 
 项目图标采用深石墨底座和青色符号，底座外保持透明。大括号代表 JSON 出图配置，中间带锚点的曲线代表可编辑 SVG。
