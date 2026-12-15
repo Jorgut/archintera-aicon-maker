@@ -1,0 +1,734 @@
+{
+ "icon_set": {
+  "name": "AICON 设计 Design",
+  "system": {
+   "grid": 24,
+   "live_area": 20,
+   "stroke": 1.75,
+   "cap": "round",
+   "join": "round",
+   "color": "currentColor",
+   "duotone_fill_opacity": 0.14
+  },
+  "icons": [
+   {
+    "type": "pen-tool",
+    "label_zh": "钢笔工具",
+    "inspiration": "Pen tool nib diamond with center hole and slit.",
+    "geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        12,
+        3.5
+       ],
+       [
+        17.5,
+        14
+       ],
+       [
+        12,
+        20.5
+       ],
+       [
+        6.5,
+        14
+       ]
+      ],
+      "closed": true
+     },
+     {
+      "kind": "circle",
+      "cx": 12,
+      "cy": 13,
+      "r": 2.2
+     },
+     {
+      "kind": "line",
+      "x1": 12,
+      "y1": 15.2,
+      "x2": 12,
+      "y2": 20.5
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        12,
+        3.5
+       ],
+       [
+        17.5,
+        14
+       ],
+       [
+        12,
+        20.5
+       ],
+       [
+        6.5,
+        14
+       ]
+      ],
+      "closed": true
+     }
+    ]
+   },
+   {
+    "type": "palette",
+    "label_zh": "调色板",
+    "inspiration": "Artist palette blob with four paint dots.",
+    "geometry": [
+     {
+      "kind": "bez",
+      "points": [
+       [
+        12,
+        3.5
+       ],
+       [
+        17.5,
+        3.5
+       ],
+       [
+        20.5,
+        7.5
+       ],
+       [
+        20.5,
+        12
+       ],
+       [
+        20.5,
+        15
+       ],
+       [
+        18,
+        16
+       ],
+       [
+        15.5,
+        16
+       ],
+       [
+        13.5,
+        16
+       ],
+       [
+        13.5,
+        18.5
+       ],
+       [
+        11.5,
+        20.5
+       ],
+       [
+        8.5,
+        20.5
+       ],
+       [
+        5,
+        17.5
+       ],
+       [
+        3.5,
+        13
+       ],
+       [
+        3.5,
+        8.5
+       ],
+       [
+        7,
+        3.5
+       ],
+       [
+        12,
+        3.5
+       ]
+      ]
+     },
+     {
+      "kind": "dot",
+      "cx": 8,
+      "cy": 9,
+      "r": 1.3
+     },
+     {
+      "kind": "dot",
+      "cx": 12.5,
+      "cy": 7.5,
+      "r": 1.3
+     },
+     {
+      "kind": "dot",
+      "cx": 16.5,
+      "cy": 10,
+      "r": 1.3
+     },
+     {
+      "kind": "dot",
+      "cx": 8.5,
+      "cy": 14.5,
+      "r": 1.3
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "circle",
+      "cx": 12,
+      "cy": 12,
+      "r": 7
+     }
+    ]
+   },
+   {
+    "type": "type",
+    "label_zh": "字体",
+    "inspiration": "Capital T letterform with top bar and foot serif line.",
+    "geometry": [
+     {
+      "kind": "line",
+      "x1": 5,
+      "y1": 5.5,
+      "x2": 19,
+      "y2": 5.5
+     },
+     {
+      "kind": "line",
+      "x1": 12,
+      "y1": 5.5,
+      "x2": 12,
+      "y2": 19
+     },
+     {
+      "kind": "line",
+      "x1": 8.5,
+      "y1": 19,
+      "x2": 15.5,
+      "y2": 19
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "rect",
+      "x": 5,
+      "y": 4.2,
+      "w": 14,
+      "h": 3.4,
+      "r": 1
+     }
+    ]
+   },
+   {
+    "type": "layout-grid",
+    "label_zh": "版式网格",
+    "inspiration": "Layout frame split into header and two columns.",
+    "geometry": [
+     {
+      "kind": "rect",
+      "x": 4,
+      "y": 4,
+      "w": 16,
+      "h": 16,
+      "r": 2
+     },
+     {
+      "kind": "line",
+      "x1": 4.9,
+      "y1": 10,
+      "x2": 19.1,
+      "y2": 10
+     },
+     {
+      "kind": "line",
+      "x1": 12,
+      "y1": 10.9,
+      "x2": 12,
+      "y2": 19.1
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "rect",
+      "x": 4,
+      "y": 4,
+      "w": 16,
+      "h": 6,
+      "r": 0
+     }
+    ]
+   },
+   {
+    "type": "crop",
+    "label_zh": "裁切",
+    "inspiration": "Two overlapping crop corner brackets.",
+    "geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        7,
+        3.5
+       ],
+       [
+        7,
+        17
+       ],
+       [
+        20.5,
+        17
+       ]
+      ],
+      "closed": false
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        17,
+        20.5
+       ],
+       [
+        17,
+        7
+       ],
+       [
+        3.5,
+        7
+       ]
+      ],
+      "closed": false
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "rect",
+      "x": 7,
+      "y": 7,
+      "w": 10,
+      "h": 10,
+      "r": 0
+     }
+    ]
+   },
+   {
+    "type": "eyedropper",
+    "label_zh": "吸管",
+    "inspiration": "Diagonal eyedropper pipette with cap band.",
+    "geometry": [
+     {
+      "kind": "circle",
+      "cx": 17.5,
+      "cy": 6.5,
+      "r": 3.2
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        15.2,
+        8.8
+       ],
+       [
+        18.2,
+        11.8
+       ],
+       [
+        10.5,
+        18.5
+       ],
+       [
+        6.5,
+        19.5
+       ],
+       [
+        7.5,
+        15.5
+       ]
+      ],
+      "closed": true
+     },
+     {
+      "kind": "dot",
+      "cx": 6,
+      "cy": 20.6,
+      "r": 1.0
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "circle",
+      "cx": 17.5,
+      "cy": 6.5,
+      "r": 3.2
+     }
+    ]
+   },
+   {
+    "type": "brush",
+    "label_zh": "画笔",
+    "inspiration": "Paint brush handle with a curved bristle tip.",
+    "geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        15,
+        4
+       ],
+       [
+        20,
+        9
+       ],
+       [
+        12.5,
+        16.5
+       ],
+       [
+        8.5,
+        12.5
+       ]
+      ],
+      "closed": true
+     },
+     {
+      "kind": "bez",
+      "points": [
+       [
+        8.5,
+        12.5
+       ],
+       [
+        5.5,
+        14.5
+       ],
+       [
+        3.8,
+        17.5
+       ],
+       [
+        3.5,
+        20.8
+       ],
+       [
+        6.8,
+        20.6
+       ],
+       [
+        10.5,
+        18.8
+       ],
+       [
+        12.5,
+        16.5
+       ]
+      ]
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        15,
+        4
+       ],
+       [
+        20,
+        9
+       ],
+       [
+        12.5,
+        16.5
+       ],
+       [
+        8.5,
+        12.5
+       ]
+      ],
+      "closed": true
+     }
+    ]
+   },
+   {
+    "type": "shapes",
+    "label_zh": "图形",
+    "inspiration": "Circle, square and triangle basic shapes overlapping.",
+    "geometry": [
+     {
+      "kind": "circle",
+      "cx": 8,
+      "cy": 8.5,
+      "r": 4.2
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        16.5,
+        4.3
+       ],
+       [
+        20.8,
+        12
+       ],
+       [
+        12.2,
+        12
+       ]
+      ],
+      "closed": true
+     },
+     {
+      "kind": "rect",
+      "x": 7.5,
+      "y": 14.5,
+      "w": 9,
+      "h": 7,
+      "r": 1.5
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "circle",
+      "cx": 8,
+      "cy": 8.5,
+      "r": 4.2
+     }
+    ]
+   },
+   {
+    "type": "image",
+    "label_zh": "图片",
+    "inspiration": "Picture frame with sun dot and mountain line.",
+    "geometry": [
+     {
+      "kind": "rect",
+      "x": 3.5,
+      "y": 5,
+      "w": 17,
+      "h": 14,
+      "r": 2
+     },
+     {
+      "kind": "circle",
+      "cx": 8.5,
+      "cy": 10,
+      "r": 1.8
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        4.5,
+        17.5
+       ],
+       [
+        10,
+        12
+       ],
+       [
+        13.5,
+        15.5
+       ],
+       [
+        16,
+        13
+       ],
+       [
+        19.5,
+        17.5
+       ]
+      ],
+      "closed": false
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "rect",
+      "x": 3.5,
+      "y": 5,
+      "w": 17,
+      "h": 14,
+      "r": 2
+     }
+    ]
+   },
+   {
+    "type": "cursor",
+    "label_zh": "选择工具",
+    "inspiration": "Selection cursor arrow.",
+    "geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        7,
+        3.5
+       ],
+       [
+        18.5,
+        11.5
+       ],
+       [
+        13,
+        12.8
+       ],
+       [
+        15.8,
+        19
+       ],
+       [
+        12.8,
+        20.5
+       ],
+       [
+        10,
+        14.5
+       ],
+       [
+        7,
+        17.5
+       ]
+      ],
+      "closed": true
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        7,
+        3.5
+       ],
+       [
+        18.5,
+        11.5
+       ],
+       [
+        13,
+        12.8
+       ],
+       [
+        15.8,
+        19
+       ],
+       [
+        12.8,
+        20.5
+       ],
+       [
+        10,
+        14.5
+       ],
+       [
+        7,
+        17.5
+       ]
+      ],
+      "closed": true
+     }
+    ]
+   },
+   {
+    "type": "component",
+    "label_zh": "组件",
+    "inspiration": "Four component blocks, three squares and one circle.",
+    "geometry": [
+     {
+      "kind": "rect",
+      "x": 4,
+      "y": 4,
+      "w": 7,
+      "h": 7,
+      "r": 1.5
+     },
+     {
+      "kind": "rect",
+      "x": 13,
+      "y": 4,
+      "w": 7,
+      "h": 7,
+      "r": 1.5
+     },
+     {
+      "kind": "rect",
+      "x": 4,
+      "y": 13,
+      "w": 7,
+      "h": 7,
+      "r": 1.5
+     },
+     {
+      "kind": "circle",
+      "cx": 16.5,
+      "cy": 16.5,
+      "r": 3.5
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "rect",
+      "x": 4,
+      "y": 4,
+      "w": 7,
+      "h": 7,
+      "r": 1.5
+     }
+    ]
+   },
+   {
+    "type": "swatches",
+    "label_zh": "色卡",
+    "inspiration": "Three overlapping color swatch cards fanning upward.",
+    "geometry": [
+     {
+      "kind": "rect",
+      "x": 4,
+      "y": 7.5,
+      "w": 9,
+      "h": 13,
+      "r": 1.5
+     },
+     {
+      "kind": "rect",
+      "x": 11,
+      "y": 3.5,
+      "w": 9,
+      "h": 13,
+      "r": 1.5
+     },
+     {
+      "kind": "line",
+      "x1": 11,
+      "y1": 8.5,
+      "x2": 20,
+      "y2": 8.5
+     },
+     {
+      "kind": "line",
+      "x1": 11,
+      "y1": 12.5,
+      "x2": 20,
+      "y2": 12.5
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "rect",
+      "x": 4,
+      "y": 7.5,
+      "w": 9,
+      "h": 13,
+      "r": 1.5
+     }
+    ]
+   }
+  ]
+ }
+}

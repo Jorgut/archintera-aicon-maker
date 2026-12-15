@@ -1,0 +1,916 @@
+{
+ "icon_set": {
+  "name": "AICON 空间交互 Spatial",
+  "system": {
+   "grid": 24,
+   "live_area": 20,
+   "stroke": 1.75,
+   "cap": "round",
+   "join": "round",
+   "color": "currentColor",
+   "duotone_fill_opacity": 0.14
+  },
+  "icons": [
+   {
+    "type": "floor-plan",
+    "label_zh": "平面图",
+    "inspiration": "Square floor plan outline with two interior walls and a door swing arc in the lower room.",
+    "geometry": [
+     {
+      "kind": "rect",
+      "x": 3,
+      "y": 3,
+      "w": 18,
+      "h": 18,
+      "r": 2
+     },
+     {
+      "kind": "line",
+      "x1": 13,
+      "y1": 3.9,
+      "x2": 13,
+      "y2": 13
+     },
+     {
+      "kind": "line",
+      "x1": 13,
+      "y1": 13,
+      "x2": 20.1,
+      "y2": 13
+     },
+     {
+      "kind": "line",
+      "x1": 13,
+      "y1": 17,
+      "x2": 13,
+      "y2": 20.1
+     },
+     {
+      "kind": "line",
+      "x1": 13,
+      "y1": 17,
+      "x2": 10.2,
+      "y2": 14.2
+     },
+     {
+      "kind": "arc",
+      "cx": 13,
+      "cy": 17,
+      "r": 4,
+      "a0": -135,
+      "a1": -90
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "rect",
+      "x": 13,
+      "y": 3,
+      "w": 8,
+      "h": 10,
+      "r": 0
+     }
+    ]
+   },
+   {
+    "type": "cube-3d",
+    "label_zh": "三维体块",
+    "inspiration": "Isometric cube with a highlighted top face and clean Y-shaped inner edges.",
+    "geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        12,
+        3
+       ],
+       [
+        20,
+        7.5
+       ],
+       [
+        20,
+        16.5
+       ],
+       [
+        12,
+        21
+       ],
+       [
+        4,
+        16.5
+       ],
+       [
+        4,
+        7.5
+       ]
+      ],
+      "closed": true
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        4,
+        7.5
+       ],
+       [
+        12,
+        12
+       ],
+       [
+        20,
+        7.5
+       ]
+      ],
+      "closed": false
+     },
+     {
+      "kind": "line",
+      "x1": 12,
+      "y1": 12,
+      "x2": 12,
+      "y2": 21
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        12,
+        3
+       ],
+       [
+        20,
+        7.5
+       ],
+       [
+        12,
+        12
+       ],
+       [
+        4,
+        7.5
+       ]
+      ],
+      "closed": true
+     }
+    ]
+   },
+   {
+    "type": "layers",
+    "label_zh": "图层",
+    "inspiration": "Three stacked diamond layers, the top sheet solid, two chevron sheets below.",
+    "geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        12,
+        3
+       ],
+       [
+        21,
+        8
+       ],
+       [
+        12,
+        13
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      "closed": true
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        3,
+        12
+       ],
+       [
+        12,
+        17
+       ],
+       [
+        21,
+        12
+       ]
+      ],
+      "closed": false
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        3,
+        16
+       ],
+       [
+        12,
+        21
+       ],
+       [
+        21,
+        16
+       ]
+      ],
+      "closed": false
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        12,
+        3
+       ],
+       [
+        21,
+        8
+       ],
+       [
+        12,
+        13
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      "closed": true
+     }
+    ]
+   },
+   {
+    "type": "threshold",
+    "label_zh": "门槛/入口",
+    "inspiration": "Tall doorway frame on a ground line with one round door knob.",
+    "geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        6.5,
+        20.5
+       ],
+       [
+        6.5,
+        3.5
+       ],
+       [
+        17.5,
+        3.5
+       ],
+       [
+        17.5,
+        20.5
+       ]
+      ],
+      "closed": false
+     },
+     {
+      "kind": "line",
+      "x1": 3,
+      "y1": 20.5,
+      "x2": 21,
+      "y2": 20.5
+     },
+     {
+      "kind": "dot",
+      "cx": 14.8,
+      "cy": 12,
+      "r": 1.1
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "rect",
+      "x": 6.5,
+      "y": 3.5,
+      "w": 11,
+      "h": 17,
+      "r": 0
+     }
+    ]
+   },
+   {
+    "type": "stairs",
+    "label_zh": "楼梯",
+    "inspiration": "Architectural stair section silhouette with a diagonal handrail line above the steps.",
+    "geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        3,
+        20
+       ],
+       [
+        8,
+        20
+       ],
+       [
+        8,
+        15
+       ],
+       [
+        13,
+        15
+       ],
+       [
+        13,
+        10
+       ],
+       [
+        18,
+        10
+       ],
+       [
+        18,
+        5
+       ],
+       [
+        21,
+        5
+       ],
+       [
+        21,
+        20
+       ]
+      ],
+      "closed": true
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        3,
+        20
+       ],
+       [
+        8,
+        20
+       ],
+       [
+        8,
+        15
+       ],
+       [
+        13,
+        15
+       ],
+       [
+        13,
+        10
+       ],
+       [
+        18,
+        10
+       ],
+       [
+        18,
+        5
+       ],
+       [
+        21,
+        5
+       ],
+       [
+        21,
+        20
+       ]
+      ],
+      "closed": true
+     }
+    ]
+   },
+   {
+    "type": "window-light",
+    "label_zh": "窗/采光",
+    "inspiration": "Four-pane window with one pane softly lit.",
+    "geometry": [
+     {
+      "kind": "rect",
+      "x": 5,
+      "y": 3,
+      "w": 14,
+      "h": 18,
+      "r": 2
+     },
+     {
+      "kind": "line",
+      "x1": 12,
+      "y1": 4.2,
+      "x2": 12,
+      "y2": 19.8
+     },
+     {
+      "kind": "line",
+      "x1": 6.2,
+      "y1": 12,
+      "x2": 17.8,
+      "y2": 12
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "rect",
+      "x": 5,
+      "y": 3,
+      "w": 7,
+      "h": 9,
+      "r": 0
+     }
+    ]
+   },
+   {
+    "type": "ruler",
+    "label_zh": "尺度",
+    "inspiration": "Diagonal ruler with three short measurement ticks along one edge.",
+    "geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        3.8,
+        18.6
+       ],
+       [
+        18.6,
+        3.8
+       ],
+       [
+        21.4,
+        6.6
+       ],
+       [
+        6.6,
+        21.4
+       ]
+      ],
+      "closed": true
+     },
+     {
+      "kind": "line",
+      "x1": 7.6,
+      "y1": 16,
+      "x2": 8.7,
+      "y2": 17.1
+     },
+     {
+      "kind": "line",
+      "x1": 10.6,
+      "y1": 13,
+      "x2": 11.7,
+      "y2": 14.1
+     },
+     {
+      "kind": "line",
+      "x1": 13.6,
+      "y1": 10,
+      "x2": 14.7,
+      "y2": 11.1
+     },
+     {
+      "kind": "line",
+      "x1": 16.6,
+      "y1": 7,
+      "x2": 17.7,
+      "y2": 8.1
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        3.8,
+        18.6
+       ],
+       [
+        18.6,
+        3.8
+       ],
+       [
+        21.4,
+        6.6
+       ],
+       [
+        6.6,
+        21.4
+       ]
+      ],
+      "closed": true
+     }
+    ]
+   },
+   {
+    "type": "compass",
+    "label_zh": "方位",
+    "inspiration": "Compass ring with a two-tone diamond needle pointing upper right.",
+    "geometry": [
+     {
+      "kind": "circle",
+      "cx": 12,
+      "cy": 12,
+      "r": 9
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        15.8,
+        8.2
+       ],
+       [
+        13.2,
+        13.2
+       ],
+       [
+        8.2,
+        15.8
+       ],
+       [
+        10.8,
+        10.8
+       ]
+      ],
+      "closed": true
+     },
+     {
+      "kind": "dot",
+      "cx": 12,
+      "cy": 12,
+      "r": 1.0
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        15.8,
+        8.2
+       ],
+       [
+        13.2,
+        13.2
+       ],
+       [
+        10.8,
+        10.8
+       ]
+      ],
+      "closed": true
+     }
+    ]
+   },
+   {
+    "type": "route",
+    "label_zh": "动线",
+    "inspiration": "Two ring waypoints joined by one smooth S-curve route.",
+    "geometry": [
+     {
+      "kind": "circle",
+      "cx": 6,
+      "cy": 18,
+      "r": 2.8
+     },
+     {
+      "kind": "circle",
+      "cx": 18,
+      "cy": 6,
+      "r": 2.8
+     },
+     {
+      "kind": "dot",
+      "cx": 6,
+      "cy": 18,
+      "r": 1.0
+     },
+     {
+      "kind": "dot",
+      "cx": 18,
+      "cy": 6,
+      "r": 1.0
+     },
+     {
+      "kind": "bez",
+      "points": [
+       [
+        8.2,
+        16.4
+       ],
+       [
+        13.5,
+        15.5
+       ],
+       [
+        10.5,
+        8.5
+       ],
+       [
+        15.8,
+        7.6
+       ]
+      ]
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "circle",
+      "cx": 18,
+      "cy": 6,
+      "r": 2.8
+     }
+    ]
+   },
+   {
+    "type": "point-cloud",
+    "label_zh": "点云扫描",
+    "inspiration": "Four scan corner brackets framing a neat three-by-three point cloud grid.",
+    "geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        8,
+        3
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      "closed": false
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        16,
+        3
+       ],
+       [
+        21,
+        3
+       ],
+       [
+        21,
+        8
+       ]
+      ],
+      "closed": false
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        21,
+        16
+       ],
+       [
+        21,
+        21
+       ],
+       [
+        16,
+        21
+       ]
+      ],
+      "closed": false
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        8,
+        21
+       ],
+       [
+        3,
+        21
+       ],
+       [
+        3,
+        16
+       ]
+      ],
+      "closed": false
+     },
+     {
+      "kind": "dot",
+      "cx": 8.5,
+      "cy": 8.5,
+      "r": 1.0
+     },
+     {
+      "kind": "dot",
+      "cx": 12,
+      "cy": 8.5,
+      "r": 1.0
+     },
+     {
+      "kind": "dot",
+      "cx": 15.5,
+      "cy": 8.5,
+      "r": 1.0
+     },
+     {
+      "kind": "dot",
+      "cx": 8.5,
+      "cy": 12,
+      "r": 1.0
+     },
+     {
+      "kind": "dot",
+      "cx": 12,
+      "cy": 12,
+      "r": 1.0
+     },
+     {
+      "kind": "dot",
+      "cx": 15.5,
+      "cy": 12,
+      "r": 1.0
+     },
+     {
+      "kind": "dot",
+      "cx": 8.5,
+      "cy": 15.5,
+      "r": 1.0
+     },
+     {
+      "kind": "dot",
+      "cx": 12,
+      "cy": 15.5,
+      "r": 1.0
+     },
+     {
+      "kind": "dot",
+      "cx": 15.5,
+      "cy": 15.5,
+      "r": 1.0
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "rect",
+      "x": 7,
+      "y": 7,
+      "w": 10,
+      "h": 10,
+      "r": 2
+     }
+    ]
+   },
+   {
+    "type": "axes-3d",
+    "label_zh": "三维坐标",
+    "inspiration": "Three-axis 3D gizmo with arrowheads radiating from one origin point.",
+    "geometry": [
+     {
+      "kind": "line",
+      "x1": 12,
+      "y1": 13,
+      "x2": 12,
+      "y2": 4.5
+     },
+     {
+      "kind": "line",
+      "x1": 12,
+      "y1": 13,
+      "x2": 4.5,
+      "y2": 19
+     },
+     {
+      "kind": "line",
+      "x1": 12,
+      "y1": 13,
+      "x2": 19.5,
+      "y2": 19
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        9.3,
+        7.2
+       ],
+       [
+        12,
+        4.3
+       ],
+       [
+        14.7,
+        7.2
+       ]
+      ],
+      "closed": false
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        7.6,
+        15.9
+       ],
+       [
+        4.3,
+        19.2
+       ],
+       [
+        8,
+        19.6
+       ]
+      ],
+      "closed": false
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        16.4,
+        15.9
+       ],
+       [
+        19.7,
+        19.2
+       ],
+       [
+        16,
+        19.6
+       ]
+      ],
+      "closed": false
+     },
+     {
+      "kind": "dot",
+      "cx": 12,
+      "cy": 13,
+      "r": 1.3
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "circle",
+      "cx": 12,
+      "cy": 13,
+      "r": 3.4
+     }
+    ]
+   },
+   {
+    "type": "panorama-360",
+    "label_zh": "全景空间",
+    "inspiration": "Sphere wireframe with one horizontal and one vertical meridian ellipse.",
+    "geometry": [
+     {
+      "kind": "circle",
+      "cx": 12,
+      "cy": 12,
+      "r": 9
+     },
+     {
+      "kind": "ellipse",
+      "cx": 12,
+      "cy": 12,
+      "rx": 9,
+      "ry": 3.6,
+      "rot": 0
+     },
+     {
+      "kind": "ellipse",
+      "cx": 12,
+      "cy": 12,
+      "rx": 3.6,
+      "ry": 9,
+      "rot": 0
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "ellipse",
+      "cx": 12,
+      "cy": 12,
+      "rx": 3.6,
+      "ry": 9,
+      "rot": 0
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,953 @@
+{
+ "icon_set": {
+  "name": "AICON 商业运营 Commerce",
+  "system": {
+   "grid": 24,
+   "live_area": 20,
+   "stroke": 1.75,
+   "cap": "round",
+   "join": "round",
+   "color": "currentColor",
+   "duotone_fill_opacity": 0.14
+  },
+  "icons": [
+   {
+    "type": "storefront",
+    "label_zh": "门店",
+    "inspiration": "Shopfront with a scalloped awning, two walls and a centered door.",
+    "geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        4,
+        9
+       ],
+       [
+        6,
+        4
+       ],
+       [
+        18,
+        4
+       ],
+       [
+        20,
+        9
+       ]
+      ],
+      "closed": false
+     },
+     {
+      "kind": "arc",
+      "cx": 6,
+      "cy": 9,
+      "r": 2,
+      "a0": 0,
+      "a1": 180
+     },
+     {
+      "kind": "arc",
+      "cx": 10,
+      "cy": 9,
+      "r": 2,
+      "a0": 0,
+      "a1": 180
+     },
+     {
+      "kind": "arc",
+      "cx": 14,
+      "cy": 9,
+      "r": 2,
+      "a0": 0,
+      "a1": 180
+     },
+     {
+      "kind": "arc",
+      "cx": 18,
+      "cy": 9,
+      "r": 2,
+      "a0": 0,
+      "a1": 180
+     },
+     {
+      "kind": "line",
+      "x1": 6,
+      "y1": 11,
+      "x2": 6,
+      "y2": 20
+     },
+     {
+      "kind": "line",
+      "x1": 18,
+      "y1": 11,
+      "x2": 18,
+      "y2": 20
+     },
+     {
+      "kind": "line",
+      "x1": 4,
+      "y1": 20,
+      "x2": 20,
+      "y2": 20
+     },
+     {
+      "kind": "rect",
+      "x": 10,
+      "y": 14,
+      "w": 4,
+      "h": 6,
+      "r": 0.8
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        4,
+        9
+       ],
+       [
+        6,
+        4
+       ],
+       [
+        18,
+        4
+       ],
+       [
+        20,
+        9
+       ]
+      ],
+      "closed": true
+     }
+    ]
+   },
+   {
+    "type": "coffee",
+    "label_zh": "咖啡餐饮",
+    "inspiration": "Takeaway coffee cup with lid, sleeve line and two wavy steam curls.",
+    "geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        5.5,
+        9
+       ],
+       [
+        18.5,
+        9
+       ],
+       [
+        17,
+        20
+       ],
+       [
+        7,
+        20
+       ]
+      ],
+      "closed": true
+     },
+     {
+      "kind": "line",
+      "x1": 5,
+      "y1": 9,
+      "x2": 19,
+      "y2": 9
+     },
+     {
+      "kind": "line",
+      "x1": 6.3,
+      "y1": 14,
+      "x2": 17.7,
+      "y2": 14
+     },
+     {
+      "kind": "bez",
+      "points": [
+       [
+        9,
+        6.8
+       ],
+       [
+        7.8,
+        5.4
+       ],
+       [
+        10.2,
+        4.8
+       ],
+       [
+        9,
+        3.2
+       ]
+      ]
+     },
+     {
+      "kind": "bez",
+      "points": [
+       [
+        15,
+        6.8
+       ],
+       [
+        13.8,
+        5.4
+       ],
+       [
+        16.2,
+        4.8
+       ],
+       [
+        15,
+        3.2
+       ]
+      ]
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        5.5,
+        9
+       ],
+       [
+        18.5,
+        9
+       ],
+       [
+        17.7,
+        14
+       ],
+       [
+        6.3,
+        14
+       ]
+      ],
+      "closed": true
+     }
+    ]
+   },
+   {
+    "type": "bag",
+    "label_zh": "零售",
+    "inspiration": "Shopping bag with a semicircular handle.",
+    "geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        6,
+        8
+       ],
+       [
+        18,
+        8
+       ],
+       [
+        19,
+        20
+       ],
+       [
+        5,
+        20
+       ]
+      ],
+      "closed": true
+     },
+     {
+      "kind": "arc",
+      "cx": 12,
+      "cy": 8,
+      "r": 3.5,
+      "a0": 180,
+      "a1": 360
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        6,
+        8
+       ],
+       [
+        18,
+        8
+       ],
+       [
+        19,
+        20
+       ],
+       [
+        5,
+        20
+       ]
+      ],
+      "closed": true
+     }
+    ]
+   },
+   {
+    "type": "chart",
+    "label_zh": "经营数据",
+    "inspiration": "Bar chart with three columns, the tallest highlighted, on L-shaped axes.",
+    "geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        4,
+        4
+       ],
+       [
+        4,
+        20
+       ],
+       [
+        20,
+        20
+       ]
+      ],
+      "closed": false
+     },
+     {
+      "kind": "rect",
+      "x": 6.8,
+      "y": 12,
+      "w": 3.2,
+      "h": 8,
+      "r": 0.8
+     },
+     {
+      "kind": "rect",
+      "x": 11.3,
+      "y": 7.5,
+      "w": 3.2,
+      "h": 12.5,
+      "r": 0.8
+     },
+     {
+      "kind": "rect",
+      "x": 15.8,
+      "y": 14,
+      "w": 3.2,
+      "h": 6,
+      "r": 0.8
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "rect",
+      "x": 11.3,
+      "y": 7.5,
+      "w": 3.2,
+      "h": 12.5,
+      "r": 0.8
+     }
+    ]
+   },
+   {
+    "type": "receipt",
+    "label_zh": "订单/小票",
+    "inspiration": "Receipt with zigzag bottom edge and two text lines.",
+    "geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        6,
+        3
+       ],
+       [
+        18,
+        3
+       ],
+       [
+        18,
+        20
+       ],
+       [
+        15,
+        18
+       ],
+       [
+        12,
+        20
+       ],
+       [
+        9,
+        18
+       ],
+       [
+        6,
+        20
+       ]
+      ],
+      "closed": true
+     },
+     {
+      "kind": "line",
+      "x1": 9,
+      "y1": 8,
+      "x2": 15,
+      "y2": 8
+     },
+     {
+      "kind": "line",
+      "x1": 9,
+      "y1": 12,
+      "x2": 15,
+      "y2": 12
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        6,
+        3
+       ],
+       [
+        18,
+        3
+       ],
+       [
+        18,
+        20
+       ],
+       [
+        15,
+        18
+       ],
+       [
+        12,
+        20
+       ],
+       [
+        9,
+        18
+       ],
+       [
+        6,
+        20
+       ]
+      ],
+      "closed": true
+     }
+    ]
+   },
+   {
+    "type": "tag",
+    "label_zh": "价格/促销",
+    "inspiration": "Diagonal price tag with a punched hole near the corner.",
+    "geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        4,
+        4
+       ],
+       [
+        12,
+        4
+       ],
+       [
+        20,
+        12
+       ],
+       [
+        12,
+        20
+       ],
+       [
+        4,
+        12
+       ]
+      ],
+      "closed": true
+     },
+     {
+      "kind": "circle",
+      "cx": 8.2,
+      "cy": 8.2,
+      "r": 1.6
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        4,
+        4
+       ],
+       [
+        12,
+        4
+       ],
+       [
+        20,
+        12
+       ],
+       [
+        12,
+        20
+       ],
+       [
+        4,
+        12
+       ]
+      ],
+      "closed": true
+     }
+    ]
+   },
+   {
+    "type": "footfall",
+    "label_zh": "客流",
+    "inspiration": "Two people, front figure larger, representing visitor footfall.",
+    "geometry": [
+     {
+      "kind": "circle",
+      "cx": 8.5,
+      "cy": 8,
+      "r": 3.6
+     },
+     {
+      "kind": "arc",
+      "cx": 8.5,
+      "cy": 20.5,
+      "r": 6,
+      "a0": 180,
+      "a1": 360
+     },
+     {
+      "kind": "circle",
+      "cx": 16.8,
+      "cy": 9.2,
+      "r": 2.9
+     },
+     {
+      "kind": "arc",
+      "cx": 16.8,
+      "cy": 20.5,
+      "r": 4.4,
+      "a0": 185,
+      "a1": 355
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "circle",
+      "cx": 8.5,
+      "cy": 8,
+      "r": 3.6
+     }
+    ]
+   },
+   {
+    "type": "clock",
+    "label_zh": "营业时间",
+    "inspiration": "Clock face with hour and minute hands.",
+    "geometry": [
+     {
+      "kind": "circle",
+      "cx": 12,
+      "cy": 12,
+      "r": 9
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        12,
+        7
+       ],
+       [
+        12,
+        12
+       ],
+       [
+        16,
+        14.2
+       ]
+      ],
+      "closed": false
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "circle",
+      "cx": 12,
+      "cy": 12,
+      "r": 9
+     }
+    ]
+   },
+   {
+    "type": "card",
+    "label_zh": "支付",
+    "inspiration": "Payment card with a top stripe and one short number line.",
+    "geometry": [
+     {
+      "kind": "rect",
+      "x": 3,
+      "y": 6,
+      "w": 18,
+      "h": 13,
+      "r": 2
+     },
+     {
+      "kind": "line",
+      "x1": 4.2,
+      "y1": 10,
+      "x2": 19.8,
+      "y2": 10
+     },
+     {
+      "kind": "line",
+      "x1": 6.5,
+      "y1": 15.5,
+      "x2": 10.5,
+      "y2": 15.5
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "rect",
+      "x": 3,
+      "y": 6,
+      "w": 18,
+      "h": 4,
+      "r": 0
+     }
+    ]
+   },
+   {
+    "type": "megaphone",
+    "label_zh": "推广",
+    "inspiration": "Megaphone cone with handle and one sound arc.",
+    "geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        4,
+        10
+       ],
+       [
+        15,
+        5
+       ],
+       [
+        15,
+        19
+       ],
+       [
+        4,
+        14
+       ]
+      ],
+      "closed": true
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        7,
+        14.6
+       ],
+       [
+        8.6,
+        20
+       ],
+       [
+        11.6,
+        20
+       ],
+       [
+        10.2,
+        15.4
+       ]
+      ],
+      "closed": false
+     },
+     {
+      "kind": "arc",
+      "cx": 16.2,
+      "cy": 12,
+      "r": 3.4,
+      "a0": -50,
+      "a1": 50
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        4,
+        10
+       ],
+       [
+        15,
+        5
+       ],
+       [
+        15,
+        19
+       ],
+       [
+        4,
+        14
+       ]
+      ],
+      "closed": true
+     }
+    ]
+   },
+   {
+    "type": "star",
+    "label_zh": "评分",
+    "inspiration": "Five-point rating star.",
+    "geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        12.0,
+        3.3
+       ],
+       [
+        14.17,
+        9.31
+       ],
+       [
+        20.56,
+        9.52
+       ],
+       [
+        15.52,
+        13.44
+       ],
+       [
+        17.29,
+        19.58
+       ],
+       [
+        12.0,
+        16.0
+       ],
+       [
+        6.71,
+        19.58
+       ],
+       [
+        8.48,
+        13.44
+       ],
+       [
+        3.44,
+        9.52
+       ],
+       [
+        9.83,
+        9.31
+       ]
+      ],
+      "closed": true
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        12.0,
+        3.3
+       ],
+       [
+        14.17,
+        9.31
+       ],
+       [
+        20.56,
+        9.52
+       ],
+       [
+        15.52,
+        13.44
+       ],
+       [
+        17.29,
+        19.58
+       ],
+       [
+        12.0,
+        16.0
+       ],
+       [
+        6.71,
+        19.58
+       ],
+       [
+        8.48,
+        13.44
+       ],
+       [
+        3.44,
+        9.52
+       ],
+       [
+        9.83,
+        9.31
+       ]
+      ],
+      "closed": true
+     }
+    ]
+   },
+   {
+    "type": "site-pin",
+    "label_zh": "选址",
+    "inspiration": "Map location pin with a solid center dot.",
+    "geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        12,
+        21.5
+       ],
+       [
+        7.82,
+        14.98
+       ],
+       [
+        6.9,
+        14.03
+       ],
+       [
+        6.19,
+        12.92
+       ],
+       [
+        5.72,
+        11.68
+       ],
+       [
+        5.51,
+        10.38
+       ],
+       [
+        5.57,
+        9.06
+       ],
+       [
+        5.89,
+        7.78
+       ],
+       [
+        6.47,
+        6.59
+       ],
+       [
+        7.27,
+        5.54
+       ],
+       [
+        8.27,
+        4.68
+       ],
+       [
+        9.43,
+        4.03
+       ],
+       [
+        10.69,
+        3.63
+       ],
+       [
+        12.0,
+        3.5
+       ],
+       [
+        13.31,
+        3.63
+       ],
+       [
+        14.57,
+        4.03
+       ],
+       [
+        15.73,
+        4.68
+       ],
+       [
+        16.73,
+        5.54
+       ],
+       [
+        17.53,
+        6.59
+       ],
+       [
+        18.11,
+        7.78
+       ],
+       [
+        18.43,
+        9.06
+       ],
+       [
+        18.49,
+        10.38
+       ],
+       [
+        18.28,
+        11.68
+       ],
+       [
+        17.81,
+        12.92
+       ],
+       [
+        17.1,
+        14.03
+       ],
+       [
+        16.18,
+        14.98
+       ]
+      ],
+      "closed": true
+     },
+     {
+      "kind": "dot",
+      "cx": 12,
+      "cy": 10,
+      "r": 2.0
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "circle",
+      "cx": 12,
+      "cy": 10,
+      "r": 6.5
+     }
+    ]
+   }
+  ]
+ }
+}

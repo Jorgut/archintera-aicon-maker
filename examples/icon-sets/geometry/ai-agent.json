@@ -1,0 +1,977 @@
+{
+ "icon_set": {
+  "name": "AICON AI Agent / 开发",
+  "system": {
+   "grid": 24,
+   "live_area": 20,
+   "stroke": 1.75,
+   "cap": "round",
+   "join": "round",
+   "color": "currentColor",
+   "duotone_fill_opacity": 0.14
+  },
+  "icons": [
+   {
+    "type": "bot",
+    "label_zh": "智能体",
+    "inspiration": "Friendly rounded robot head with antenna, ear caps, dot eyes and a straight mouth.",
+    "geometry": [
+     {
+      "kind": "rect",
+      "x": 5,
+      "y": 8,
+      "w": 14,
+      "h": 11,
+      "r": 3
+     },
+     {
+      "kind": "line",
+      "x1": 12,
+      "y1": 8,
+      "x2": 12,
+      "y2": 4.8
+     },
+     {
+      "kind": "dot",
+      "cx": 12,
+      "cy": 3.6,
+      "r": 1.1
+     },
+     {
+      "kind": "line",
+      "x1": 5,
+      "y1": 12.5,
+      "x2": 3.2,
+      "y2": 12.5
+     },
+     {
+      "kind": "line",
+      "x1": 18.8,
+      "y1": 12.5,
+      "x2": 21,
+      "y2": 12.5
+     },
+     {
+      "kind": "dot",
+      "cx": 9.5,
+      "cy": 13,
+      "r": 1.15
+     },
+     {
+      "kind": "dot",
+      "cx": 14.5,
+      "cy": 13,
+      "r": 1.15
+     },
+     {
+      "kind": "line",
+      "x1": 10,
+      "y1": 16.3,
+      "x2": 14,
+      "y2": 16.3
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "rect",
+      "x": 5,
+      "y": 8,
+      "w": 14,
+      "h": 11,
+      "r": 3
+     }
+    ]
+   },
+   {
+    "type": "sparkles",
+    "label_zh": "生成",
+    "inspiration": "Large four-point generation sparkle with one small sparkle at upper right.",
+    "geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        11,
+        5
+       ],
+       [
+        12.6,
+        11.4
+       ],
+       [
+        19,
+        13
+       ],
+       [
+        12.6,
+        14.6
+       ],
+       [
+        11,
+        21
+       ],
+       [
+        9.4,
+        14.6
+       ],
+       [
+        3,
+        13
+       ],
+       [
+        9.4,
+        11.4
+       ]
+      ],
+      "closed": true
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        18.5,
+        2.5
+       ],
+       [
+        19.1,
+        4.9
+       ],
+       [
+        21.5,
+        5.5
+       ],
+       [
+        19.1,
+        6.1
+       ],
+       [
+        18.5,
+        8.5
+       ],
+       [
+        17.9,
+        6.1
+       ],
+       [
+        15.5,
+        5.5
+       ],
+       [
+        17.9,
+        4.9
+       ]
+      ],
+      "closed": true
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        11,
+        5
+       ],
+       [
+        12.6,
+        11.4
+       ],
+       [
+        19,
+        13
+       ],
+       [
+        12.6,
+        14.6
+       ],
+       [
+        11,
+        21
+       ],
+       [
+        9.4,
+        14.6
+       ],
+       [
+        3,
+        13
+       ],
+       [
+        9.4,
+        11.4
+       ]
+      ],
+      "closed": true
+     }
+    ]
+   },
+   {
+    "type": "terminal",
+    "label_zh": "终端",
+    "inspiration": "Terminal window with a chevron prompt and one command line.",
+    "geometry": [
+     {
+      "kind": "rect",
+      "x": 3,
+      "y": 5,
+      "w": 18,
+      "h": 14,
+      "r": 2
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        7,
+        9.5
+       ],
+       [
+        10,
+        12
+       ],
+       [
+        7,
+        14.5
+       ]
+      ],
+      "closed": false
+     },
+     {
+      "kind": "line",
+      "x1": 13,
+      "y1": 14.5,
+      "x2": 17,
+      "y2": 14.5
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "rect",
+      "x": 3,
+      "y": 5,
+      "w": 18,
+      "h": 14,
+      "r": 2
+     }
+    ]
+   },
+   {
+    "type": "code",
+    "label_zh": "代码",
+    "inspiration": "Angle brackets with a diagonal slash between them.",
+    "geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        8,
+        7
+       ],
+       [
+        4,
+        12
+       ],
+       [
+        8,
+        17
+       ]
+      ],
+      "closed": false
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        16,
+        7
+       ],
+       [
+        20,
+        12
+       ],
+       [
+        16,
+        17
+       ]
+      ],
+      "closed": false
+     },
+     {
+      "kind": "line",
+      "x1": 13.5,
+      "y1": 5,
+      "x2": 10.5,
+      "y2": 19
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "circle",
+      "cx": 12,
+      "cy": 12,
+      "r": 5.5
+     }
+    ]
+   },
+   {
+    "type": "workflow",
+    "label_zh": "工作流",
+    "inspiration": "Two rounded workflow nodes connected by one smooth curved arrow.",
+    "geometry": [
+     {
+      "kind": "rect",
+      "x": 2.5,
+      "y": 3,
+      "w": 10,
+      "h": 7.5,
+      "r": 1.8
+     },
+     {
+      "kind": "rect",
+      "x": 11.5,
+      "y": 13.5,
+      "w": 10,
+      "h": 7.5,
+      "r": 1.8
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        12.5,
+        6.8
+       ],
+       [
+        16.5,
+        6.8
+       ],
+       [
+        16.5,
+        13.5
+       ]
+      ],
+      "closed": false
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        14.2,
+        11.2
+       ],
+       [
+        16.5,
+        13.5
+       ],
+       [
+        18.8,
+        11.2
+       ]
+      ],
+      "closed": false
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "rect",
+      "x": 2.5,
+      "y": 3,
+      "w": 10,
+      "h": 7.5,
+      "r": 1.8
+     }
+    ]
+   },
+   {
+    "type": "database",
+    "label_zh": "数据",
+    "inspiration": "Cylinder database with elliptical top and two curved layer lines.",
+    "geometry": [
+     {
+      "kind": "ellipse",
+      "cx": 12,
+      "cy": 6,
+      "rx": 8,
+      "ry": 3,
+      "rot": 0
+     },
+     {
+      "kind": "line",
+      "x1": 4,
+      "y1": 6,
+      "x2": 4,
+      "y2": 18
+     },
+     {
+      "kind": "line",
+      "x1": 20,
+      "y1": 6,
+      "x2": 20,
+      "y2": 18
+     },
+     {
+      "kind": "earc",
+      "cx": 12,
+      "cy": 18,
+      "rx": 8,
+      "ry": 3,
+      "a0": 0,
+      "a1": 180
+     },
+     {
+      "kind": "earc",
+      "cx": 12,
+      "cy": 12,
+      "rx": 8,
+      "ry": 3,
+      "a0": 0,
+      "a1": 180
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "ellipse",
+      "cx": 12,
+      "cy": 6,
+      "rx": 8,
+      "ry": 3,
+      "rot": 0
+     }
+    ]
+   },
+   {
+    "type": "chip",
+    "label_zh": "算力",
+    "inspiration": "Square processor chip with a small inner core and three pins on each side.",
+    "geometry": [
+     {
+      "kind": "rect",
+      "x": 7,
+      "y": 7,
+      "w": 10,
+      "h": 10,
+      "r": 2
+     },
+     {
+      "kind": "rect",
+      "x": 10.4,
+      "y": 10.4,
+      "w": 3.2,
+      "h": 3.2,
+      "r": 0.8
+     },
+     {
+      "kind": "line",
+      "x1": 9.5,
+      "y1": 7,
+      "x2": 9.5,
+      "y2": 4.2
+     },
+     {
+      "kind": "line",
+      "x1": 12,
+      "y1": 7,
+      "x2": 12,
+      "y2": 4.2
+     },
+     {
+      "kind": "line",
+      "x1": 14.5,
+      "y1": 7,
+      "x2": 14.5,
+      "y2": 4.2
+     },
+     {
+      "kind": "line",
+      "x1": 9.5,
+      "y1": 16.8,
+      "x2": 9.5,
+      "y2": 19.8
+     },
+     {
+      "kind": "line",
+      "x1": 12,
+      "y1": 16.8,
+      "x2": 12,
+      "y2": 19.8
+     },
+     {
+      "kind": "line",
+      "x1": 14.5,
+      "y1": 16.8,
+      "x2": 14.5,
+      "y2": 19.8
+     },
+     {
+      "kind": "line",
+      "x1": 7,
+      "y1": 9.5,
+      "x2": 4.2,
+      "y2": 9.5
+     },
+     {
+      "kind": "line",
+      "x1": 7,
+      "y1": 12,
+      "x2": 4.2,
+      "y2": 12
+     },
+     {
+      "kind": "line",
+      "x1": 7,
+      "y1": 14.5,
+      "x2": 4.2,
+      "y2": 14.5
+     },
+     {
+      "kind": "line",
+      "x1": 16.8,
+      "y1": 9.5,
+      "x2": 19.8,
+      "y2": 9.5
+     },
+     {
+      "kind": "line",
+      "x1": 16.8,
+      "y1": 12,
+      "x2": 19.8,
+      "y2": 12
+     },
+     {
+      "kind": "line",
+      "x1": 16.8,
+      "y1": 14.5,
+      "x2": 19.8,
+      "y2": 14.5
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "rect",
+      "x": 7,
+      "y": 7,
+      "w": 10,
+      "h": 10,
+      "r": 2
+     }
+    ]
+   },
+   {
+    "type": "shield-check",
+    "label_zh": "权限/安全",
+    "inspiration": "Shield outline with a clear check mark inside.",
+    "geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        12,
+        3
+       ],
+       [
+        19,
+        5.5
+       ],
+       [
+        19,
+        11
+       ],
+       [
+        18.89,
+        12.25
+       ],
+       [
+        18.56,
+        13.5
+       ],
+       [
+        18.02,
+        14.75
+       ],
+       [
+        17.25,
+        16.0
+       ],
+       [
+        16.27,
+        17.25
+       ],
+       [
+        15.06,
+        18.5
+       ],
+       [
+        13.64,
+        19.75
+       ],
+       [
+        12.0,
+        21.0
+       ],
+       [
+        10.36,
+        19.75
+       ],
+       [
+        8.94,
+        18.5
+       ],
+       [
+        7.73,
+        17.25
+       ],
+       [
+        6.75,
+        16.0
+       ],
+       [
+        5.98,
+        14.75
+       ],
+       [
+        5.440000000000001,
+        13.5
+       ],
+       [
+        5.109999999999999,
+        12.25
+       ],
+       [
+        5,
+        11
+       ],
+       [
+        5,
+        5.5
+       ]
+      ],
+      "closed": true
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        8.8,
+        11.8
+       ],
+       [
+        11.2,
+        14.2
+       ],
+       [
+        15.4,
+        9.2
+       ]
+      ],
+      "closed": false
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        12,
+        3
+       ],
+       [
+        19,
+        5.5
+       ],
+       [
+        19,
+        11
+       ],
+       [
+        12,
+        21
+       ],
+       [
+        5,
+        11
+       ],
+       [
+        5,
+        5.5
+       ]
+      ],
+      "closed": true
+     }
+    ]
+   },
+   {
+    "type": "message",
+    "label_zh": "对话",
+    "inspiration": "Rounded speech bubble with three dots and a small tail.",
+    "geometry": [
+     {
+      "kind": "rect",
+      "x": 4,
+      "y": 5,
+      "w": 16,
+      "h": 12,
+      "r": 3
+     },
+     {
+      "kind": "dot",
+      "cx": 8.5,
+      "cy": 11,
+      "r": 1.1
+     },
+     {
+      "kind": "dot",
+      "cx": 12,
+      "cy": 11,
+      "r": 1.1
+     },
+     {
+      "kind": "dot",
+      "cx": 15.5,
+      "cy": 11,
+      "r": 1.1
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        9,
+        17
+       ],
+       [
+        9,
+        20.5
+       ],
+       [
+        13.5,
+        17
+       ]
+      ],
+      "closed": false
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "rect",
+      "x": 4,
+      "y": 5,
+      "w": 16,
+      "h": 12,
+      "r": 3
+     }
+    ]
+   },
+   {
+    "type": "wand",
+    "label_zh": "一键生成",
+    "inspiration": "Magic wand diagonal with a four-point sparkle at its tip.",
+    "geometry": [
+     {
+      "kind": "line",
+      "x1": 4.5,
+      "y1": 19.5,
+      "x2": 14,
+      "y2": 10
+     },
+     {
+      "kind": "poly",
+      "points": [
+       [
+        17,
+        2.0
+       ],
+       [
+        17.9,
+        5.6
+       ],
+       [
+        21.5,
+        6.5
+       ],
+       [
+        17.9,
+        7.4
+       ],
+       [
+        17,
+        11.0
+       ],
+       [
+        16.1,
+        7.4
+       ],
+       [
+        12.5,
+        6.5
+       ],
+       [
+        16.1,
+        5.6
+       ]
+      ],
+      "closed": true
+     },
+     {
+      "kind": "dot",
+      "cx": 8,
+      "cy": 5,
+      "r": 1.0
+     },
+     {
+      "kind": "dot",
+      "cx": 20,
+      "cy": 13,
+      "r": 1.0
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "poly",
+      "points": [
+       [
+        17,
+        2.0
+       ],
+       [
+        17.9,
+        5.6
+       ],
+       [
+        21.5,
+        6.5
+       ],
+       [
+        17.9,
+        7.4
+       ],
+       [
+        17,
+        11.0
+       ],
+       [
+        16.1,
+        7.4
+       ],
+       [
+        12.5,
+        6.5
+       ],
+       [
+        16.1,
+        5.6
+       ]
+      ],
+      "closed": true
+     }
+    ]
+   },
+   {
+    "type": "git-branch",
+    "label_zh": "分支",
+    "inspiration": "Version branch diagram with three ring nodes and one curved merge line.",
+    "geometry": [
+     {
+      "kind": "circle",
+      "cx": 7,
+      "cy": 5.5,
+      "r": 2.5
+     },
+     {
+      "kind": "circle",
+      "cx": 7,
+      "cy": 18.5,
+      "r": 2.5
+     },
+     {
+      "kind": "circle",
+      "cx": 17,
+      "cy": 7,
+      "r": 2.5
+     },
+     {
+      "kind": "line",
+      "x1": 7,
+      "y1": 8,
+      "x2": 7,
+      "y2": 16
+     },
+     {
+      "kind": "bez",
+      "points": [
+       [
+        17,
+        9.5
+       ],
+       [
+        17,
+        14
+       ],
+       [
+        9.5,
+        13.5
+       ],
+       [
+        8.6,
+        16.4
+       ]
+      ]
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "circle",
+      "cx": 17,
+      "cy": 7,
+      "r": 2.5
+     }
+    ]
+   },
+   {
+    "type": "voice",
+    "label_zh": "语音",
+    "inspiration": "Capsule microphone in a U-shaped cradle on a short stand.",
+    "geometry": [
+     {
+      "kind": "rect",
+      "x": 9.5,
+      "y": 3,
+      "w": 5,
+      "h": 11,
+      "r": 2.5
+     },
+     {
+      "kind": "arc",
+      "cx": 12,
+      "cy": 11,
+      "r": 6.5,
+      "a0": 0,
+      "a1": 180
+     },
+     {
+      "kind": "line",
+      "x1": 12,
+      "y1": 17.5,
+      "x2": 12,
+      "y2": 20.5
+     },
+     {
+      "kind": "line",
+      "x1": 8,
+      "y1": 20.5,
+      "x2": 16,
+      "y2": 20.5
+     }
+    ],
+    "accent_geometry": [
+     {
+      "kind": "rect",
+      "x": 9.5,
+      "y": 3,
+      "w": 5,
+      "h": 11,
+      "r": 2.5
+     }
+    ]
+   }
+  ]
+ }
+}

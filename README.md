@@ -1,6 +1,6 @@
 # Aicon Maker by ArchIntera
 
-**Version v1.2.0 · 2026-12-16**
+**Version v1.3.0 · 2026-12-16**
 
 **One icon brief, two deliverables:** editable SVG interface icons — matched to the
 icon library already in your project and audited before delivery — and a reusable
@@ -56,6 +56,12 @@ python3 tools/qa_icon_sets.py      # schema + render + ink + duplicate gates
 python3 tools/render_from_json.py examples/icon-sets/json/medical.json --sheet
 # ^ compiles the JSON config into the exact generation prompt: the JSON is
 #   the source of truth, no hand-written prompt in between
+python3 tools/render_svg_from_json.py examples/icon-sets/geometry/medical.json out/
+# ^ geometry JSON -> SVG outline + duotone, byte-identical to the shipped set.
+# JSON is the single source for every format:
+#   geometry JSON -> SVG outline / duotone (deterministic)
+#   style JSON (shared block) -> flat-3D / frosted / neon / clay / blueprint prompt
+#   rendered sheet -> per-icon transparent PNG cutouts
 ```
 
 ### Style presets
