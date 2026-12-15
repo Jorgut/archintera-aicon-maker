@@ -1,6 +1,6 @@
 # Aicon Maker by ArchIntera
 
-**Version v1.1.1 · 2026-12-16**
+**Version v1.2.0 · 2026-12-16**
 
 **One icon brief, two deliverables:** editable SVG interface icons — matched to the
 icon library already in your project and audited before delivery — and a reusable
@@ -53,6 +53,9 @@ draft is logged in [`docs/qa-log.md`](docs/qa-log.md). Regenerate and verify:
 ```sh
 python3 tools/build_icon_sets.py   # rebuild SVG + JSON + sheets from primitives
 python3 tools/qa_icon_sets.py      # schema + render + ink + duplicate gates
+python3 tools/render_from_json.py examples/icon-sets/json/medical.json --sheet
+# ^ compiles the JSON config into the exact generation prompt: the JSON is
+#   the source of truth, no hand-written prompt in between
 ```
 
 ### Style presets

@@ -28,3 +28,12 @@ renders, dark mode sheet, realistic UI context (sidebar/cards/toolbar/tab bar),
 automated gates (XML/viewBox, rendered padding, ink outliers, duplicate
 silhouettes, JSON schema). Video and marketing assets may only use icons that
 passed all gates.
+| route (3D sample) | question mark | S-curve + pin read as ? | explicit S-ribbon path, start circle + pin |
+| floor-plan (3D) | cross in plan | generator added medical cross | prompt forbids cross symbol |
+| bot (cutout) | broken antenna | cell crop clipped antenna | regenerated sheet, antennae intact |
+| code (3D) | curly braces {} | semantic drift from </> | prompt spells angle brackets + slash |
+| workflow (3D) | share nodes | nodes too abstract | two rectangles + elbow arrow |
+| shapes (cutout) | circle clipped | group wider than cell | smaller group with margin |
+| compass (blueprint) | drawing compass | semantic drift | navigation dial specified, regenerated |
+| syringe (3D) | tiny vs set | scale inconsistency | renderer prompt from JSON fixes scale 0.75 |
+| JSON->image chain | hand-translated prompt | no program read the JSON | tools/render_from_json.py compiles config to prompt deterministically |
