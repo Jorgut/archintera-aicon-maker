@@ -29,3 +29,7 @@ name: instructions
 ## 成套示例库
 
 `examples/icon-sets/json/` 有七套已通过 Schema 校验的成套配置（spatial、ai-agent、commerce、core-ui、medical、fitness、design，每套 12 枚），与 `examples/icon-sets/svg-outline/` 的 SVG 共用同一套轮廓描述。生成新套时以它们为质量与配色基准：shared 用 flat 3D、哑光模压树脂、右上柔光；每枚 inspiration 写清主体轮廓、次要部件与留白，colors 用同色系四档（body/accent/secondary/shadow_base）。
+
+## 风格预设
+
+默认 `flat-3d-resin`（哑光模压树脂）。用户要换材质时查仓库 `docs/style-presets.md` 的预设表（frosted-glass / dark-neon / clay-pastel / blueprint-iso），整套替换 shared、保留每枚 inspiration 与色系，禁止一套内混材质。新预设须先出整套 12 枚样张过视觉 QA 才可交付。

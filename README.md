@@ -1,6 +1,6 @@
 # Aicon Maker by ArchIntera
 
-**Version v1.0.0 · 2026-12-16**
+**Version v1.1.0 · 2026-12-16**
 
 **One icon brief, two deliverables:** editable SVG interface icons — matched to the
 icon library already in your project and audited before delivery — and a reusable
@@ -54,6 +54,13 @@ draft is logged in [`docs/qa-log.md`](docs/qa-log.md). Regenerate and verify:
 python3 tools/build_icon_sets.py   # rebuild SVG + JSON + sheets from primitives
 python3 tools/qa_icon_sets.py      # schema + render + ink + duplicate gates
 ```
+
+### Style presets
+
+The JSON track ships five material presets — `flat-3d-resin` (flagship,
+verified on all seven sets), `frosted-glass`, `dark-neon`, `clay-pastel`,
+`blueprint-iso`. Swap the `shared` block, keep the silhouettes: see
+[`docs/style-presets.md`](docs/style-presets.md).
 
 ## Case: NITELAH
 
