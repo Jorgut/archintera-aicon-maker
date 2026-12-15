@@ -1,0 +1,106 @@
+{
+ "legend": {
+  "ui": "software interface icon (SVG, 16-48px)",
+  "both": "UI icon + app-icon candidate (SVG + flat-3D)"
+ },
+ "sets": {
+  "spatial": {
+   "floor-plan": "both",
+   "cube-3d": "both",
+   "layers": "ui",
+   "threshold": "both",
+   "stairs": "ui",
+   "window-light": "ui",
+   "ruler": "ui",
+   "compass": "both",
+   "route": "ui",
+   "point-cloud": "ui",
+   "axes-3d": "ui",
+   "panorama-360": "both"
+  },
+  "ai-agent": {
+   "bot": "both",
+   "sparkles": "both",
+   "terminal": "ui",
+   "code": "ui",
+   "workflow": "ui",
+   "database": "ui",
+   "chip": "ui",
+   "shield-check": "both",
+   "message": "both",
+   "wand": "both",
+   "git-branch": "ui",
+   "voice": "both"
+  },
+  "commerce": {
+   "storefront": "both",
+   "coffee": "both",
+   "bag": "both",
+   "chart": "ui",
+   "receipt": "ui",
+   "tag": "ui",
+   "footfall": "ui",
+   "clock": "ui",
+   "card": "ui",
+   "megaphone": "ui",
+   "star": "both",
+   "site-pin": "both"
+  },
+  "core-ui": {
+   "home": "ui",
+   "search": "ui",
+   "settings": "ui",
+   "bell": "ui",
+   "user": "ui",
+   "heart": "ui",
+   "calendar": "ui",
+   "folder": "ui",
+   "download": "ui",
+   "share": "ui",
+   "check-circle": "ui",
+   "edit": "ui"
+  },
+  "medical": {
+   "medical-cross": "both",
+   "stethoscope": "both",
+   "pulse-ecg": "ui",
+   "pill": "both",
+   "syringe": "ui",
+   "thermometer": "ui",
+   "dna": "ui",
+   "tooth": "both",
+   "eye-care": "ui",
+   "clipboard-health": "ui",
+   "bandage": "ui",
+   "hospital": "both"
+  },
+  "fitness": {
+   "dumbbell": "both",
+   "kettlebell": "both",
+   "flame": "both",
+   "stopwatch": "ui",
+   "trophy": "both",
+   "target": "ui",
+   "heart-rate": "both",
+   "lotus": "ui",
+   "bike": "ui",
+   "waves-swim": "ui",
+   "medal": "ui",
+   "steps": "ui"
+  },
+  "design": {
+   "pen-tool": "both",
+   "palette": "both",
+   "type": "ui",
+   "layout-grid": "ui",
+   "crop": "ui",
+   "eyedropper": "ui",
+   "brush": "both",
+   "shapes": "both",
+   "image": "ui",
+   "cursor": "both",
+   "component": "ui",
+   "swatches": "ui"
+  }
+ }
+}

@@ -1,6 +1,6 @@
 # Aicon Maker by ArchIntera
 
-**Version v1.4.0 · 2026-12-16**
+**Version v1.5.0 · 2026-12-16**
 
 **One icon brief, two deliverables:** editable SVG interface icons — matched to the
 icon library already in your project and audited before delivery — and a reusable

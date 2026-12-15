@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.5.0 · 2026-12-16
+- Usage classification: software UI icons (SVG) vs app icons (flat-3D),
+  docs/icon-usage.md + per-icon usage.json (31 app candidates)
+- All seven JSON sample sheets regenerated from renderer prompts
+- SVG audit B-item geometry fixes (threshold, axes, dna, bandage,
+  hospital, dumbbell, type, component)
+
 ## v1.4.0 · 2026-12-16
 - Style presets as machine-readable JSON (`examples/icon-sets/presets/`)
 - Geometry JSON Schema (`skills/instructions/references/geometry.schema.json`)
