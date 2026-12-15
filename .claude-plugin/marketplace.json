@@ -6,6 +6,7 @@
   "plugins": [
     {
       "name": "archintera-aicon-maker",
+      "version": "0.9.0",
       "source": "./",
       "description": "Editable SVG icon design matched to your existing library, audited before delivery, plus JSON/3D render configs for the same set."
     }

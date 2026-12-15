@@ -1,5 +1,7 @@
 # Aicon Maker by ArchIntera
 
+**Version v0.9.0 · 2026-12-15**
+
 **One icon brief, two deliverables:** editable SVG interface icons — matched to the
 icon library already in your project and audited before delivery — and a reusable
 JSON render config for the same set as 3D / skeuomorphic artwork. Most icon skills
