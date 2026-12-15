@@ -1,0 +1,256 @@
+{
+  "icon_set": {
+    "name": "AICON 空间交互 Spatial",
+    "shared": {
+      "style": "flat 3D",
+      "perspective": "front-facing, orthographic",
+      "centered": true,
+      "scale": 0.75,
+      "background": {
+        "color": "transparent",
+        "type": "transparent",
+        "gradient": false,
+        "padding": "medium"
+      },
+      "dimensions": {
+        "canvas_width": 1024,
+        "canvas_height": 1024,
+        "icon_width_ratio": 0.75,
+        "icon_height_ratio": 0.75
+      },
+      "lighting": {
+        "type": "soft directional",
+        "direction": "top-right",
+        "shadow": {
+          "enabled": true,
+          "type": "soft",
+          "opacity": 0.2,
+          "angle": 45
+        }
+      },
+      "materials": {
+        "body": "matte molded resin",
+        "accent": "satin molded resin",
+        "secondary": "satin molded resin bevel"
+      }
+    },
+    "icons": [
+      {
+        "type": "floor-plan",
+        "inspiration": "Square floor plan outline with two interior walls and a door swing arc in the lower room.",
+        "colors": {
+          "body_main": "#E4572E",
+          "accent": "#BB4726",
+          "details": {
+            "secondary": "#F3B3A1",
+            "shadow_base": "#7D3019"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "cube-3d",
+        "inspiration": "Isometric cube with a highlighted top face and clean Y-shaped inner edges.",
+        "colors": {
+          "body_main": "#E76B47",
+          "accent": "#BD583A",
+          "details": {
+            "secondary": "#F4BCAC",
+            "shadow_base": "#7F3B27"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "layers",
+        "inspiration": "Three stacked diamond layers, the top sheet solid, two chevron sheets below.",
+        "colors": {
+          "body_main": "#D2502A",
+          "accent": "#AC4222",
+          "details": {
+            "secondary": "#EBB09F",
+            "shadow_base": "#742C17"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "threshold",
+        "inspiration": "Tall doorway frame on a ground line with one round door knob.",
+        "colors": {
+          "body_main": "#E97958",
+          "accent": "#BF6348",
+          "details": {
+            "secondary": "#F5C3B4",
+            "shadow_base": "#804330"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "stairs",
+        "inspiration": "Architectural stair section silhouette with a diagonal handrail line above the steps.",
+        "colors": {
+          "body_main": "#E4572E",
+          "accent": "#BB4726",
+          "details": {
+            "secondary": "#F3B3A1",
+            "shadow_base": "#7D3019"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "window-light",
+        "inspiration": "Four-pane window with one pane softly lit.",
+        "colors": {
+          "body_main": "#E76B47",
+          "accent": "#BD583A",
+          "details": {
+            "secondary": "#F4BCAC",
+            "shadow_base": "#7F3B27"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "ruler",
+        "inspiration": "Diagonal ruler with three short measurement ticks along one edge.",
+        "colors": {
+          "body_main": "#D2502A",
+          "accent": "#AC4222",
+          "details": {
+            "secondary": "#EBB09F",
+            "shadow_base": "#742C17"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "compass",
+        "inspiration": "Compass ring with a two-tone diamond needle pointing upper right.",
+        "colors": {
+          "body_main": "#E97958",
+          "accent": "#BF6348",
+          "details": {
+            "secondary": "#F5C3B4",
+            "shadow_base": "#804330"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "route",
+        "inspiration": "Two ring waypoints joined by one smooth S-curve route.",
+        "colors": {
+          "body_main": "#E4572E",
+          "accent": "#BB4726",
+          "details": {
+            "secondary": "#F3B3A1",
+            "shadow_base": "#7D3019"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "point-cloud",
+        "inspiration": "Four scan corner brackets framing a neat three-by-three point cloud grid.",
+        "colors": {
+          "body_main": "#E76B47",
+          "accent": "#BD583A",
+          "details": {
+            "secondary": "#F4BCAC",
+            "shadow_base": "#7F3B27"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "axes-3d",
+        "inspiration": "Three-axis 3D gizmo with arrowheads radiating from one origin point.",
+        "colors": {
+          "body_main": "#D2502A",
+          "accent": "#AC4222",
+          "details": {
+            "secondary": "#EBB09F",
+            "shadow_base": "#742C17"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "panorama-360",
+        "inspiration": "Sphere wireframe with one horizontal and one vertical meridian ellipse.",
+        "colors": {
+          "body_main": "#E97958",
+          "accent": "#BF6348",
+          "details": {
+            "secondary": "#F5C3B4",
+            "shadow_base": "#804330"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      }
+    ]
+  }
+}

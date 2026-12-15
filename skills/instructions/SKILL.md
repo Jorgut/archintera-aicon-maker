@@ -25,3 +25,7 @@ name: instructions
 ## 检查输出
 
 对照 [JSON Schema](references/icon-config.schema.json) 核对外层结构、必填字段、值类型和范围。如有可用的 JSON Schema 校验器，按 Draft 2020-12 校验并修正错误。成套输出还要检查 `type` 去重、共享参数无重复覆盖，以及压缩到小尺寸后各轮廓易于辨认。只在实际运行校验或看到出图后，才将对应结果描述为已验证。
+
+## 成套示例库
+
+`examples/icon-sets/json/` 有七套已通过 Schema 校验的成套配置（spatial、ai-agent、commerce、core-ui、medical、fitness、design，每套 12 枚），与 `examples/icon-sets/svg-outline/` 的 SVG 共用同一套轮廓描述。生成新套时以它们为质量与配色基准：shared 用 flat 3D、哑光模压树脂、右上柔光；每枚 inspiration 写清主体轮廓、次要部件与留白，colors 用同色系四档（body/accent/secondary/shadow_base）。

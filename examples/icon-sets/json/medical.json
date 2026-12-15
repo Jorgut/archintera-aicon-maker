@@ -1,0 +1,256 @@
+{
+  "icon_set": {
+    "name": "AICON 医疗 Medical",
+    "shared": {
+      "style": "flat 3D",
+      "perspective": "front-facing, orthographic",
+      "centered": true,
+      "scale": 0.75,
+      "background": {
+        "color": "transparent",
+        "type": "transparent",
+        "gradient": false,
+        "padding": "medium"
+      },
+      "dimensions": {
+        "canvas_width": 1024,
+        "canvas_height": 1024,
+        "icon_width_ratio": 0.75,
+        "icon_height_ratio": 0.75
+      },
+      "lighting": {
+        "type": "soft directional",
+        "direction": "top-right",
+        "shadow": {
+          "enabled": true,
+          "type": "soft",
+          "opacity": 0.2,
+          "angle": 45
+        }
+      },
+      "materials": {
+        "body": "matte molded resin",
+        "accent": "satin molded resin",
+        "secondary": "satin molded resin bevel"
+      }
+    },
+    "icons": [
+      {
+        "type": "medical-cross",
+        "inspiration": "Bold medical cross centered in a rounded square.",
+        "colors": {
+          "body_main": "#E63946",
+          "accent": "#BD2F39",
+          "details": {
+            "secondary": "#F4A6AC",
+            "shadow_base": "#7F1F26"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "stethoscope",
+        "inspiration": "Stethoscope U-tube with earpieces and a round chest piece.",
+        "colors": {
+          "body_main": "#E9515C",
+          "accent": "#BF424B",
+          "details": {
+            "secondary": "#F5B1B6",
+            "shadow_base": "#802D33"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "pulse-ecg",
+        "inspiration": "ECG pulse trace with one sharp peak inside a monitor frame.",
+        "colors": {
+          "body_main": "#D43440",
+          "accent": "#AE2B34",
+          "details": {
+            "secondary": "#ECA4A9",
+            "shadow_base": "#751D23"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "pill",
+        "inspiration": "Diagonal capsule pill split by one band line, half tinted.",
+        "colors": {
+          "body_main": "#EB616B",
+          "accent": "#C15058",
+          "details": {
+            "secondary": "#F6B8BC",
+            "shadow_base": "#81353B"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "syringe",
+        "inspiration": "Diagonal syringe with plunger, barrel marks and needle.",
+        "colors": {
+          "body_main": "#E63946",
+          "accent": "#BD2F39",
+          "details": {
+            "secondary": "#F4A6AC",
+            "shadow_base": "#7F1F26"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "thermometer",
+        "inspiration": "Thermometer with round bulb and two scale ticks.",
+        "colors": {
+          "body_main": "#E9515C",
+          "accent": "#BF424B",
+          "details": {
+            "secondary": "#F5B1B6",
+            "shadow_base": "#802D33"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "dna",
+        "inspiration": "DNA double helix with three horizontal rungs.",
+        "colors": {
+          "body_main": "#D43440",
+          "accent": "#AE2B34",
+          "details": {
+            "secondary": "#ECA4A9",
+            "shadow_base": "#751D23"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "tooth",
+        "inspiration": "Molar tooth silhouette with two roots and a soft top dip.",
+        "colors": {
+          "body_main": "#EB616B",
+          "accent": "#C15058",
+          "details": {
+            "secondary": "#F6B8BC",
+            "shadow_base": "#81353B"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "eye-care",
+        "inspiration": "Almond eye outline with iris ring and pupil dot.",
+        "colors": {
+          "body_main": "#E63946",
+          "accent": "#BD2F39",
+          "details": {
+            "secondary": "#F4A6AC",
+            "shadow_base": "#7F1F26"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "clipboard-health",
+        "inspiration": "Medical clipboard with clip on top and a cross on the page.",
+        "colors": {
+          "body_main": "#E9515C",
+          "accent": "#BF424B",
+          "details": {
+            "secondary": "#F5B1B6",
+            "shadow_base": "#802D33"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "bandage",
+        "inspiration": "Diagonal adhesive bandage with center pad and two dots.",
+        "colors": {
+          "body_main": "#D43440",
+          "accent": "#AE2B34",
+          "details": {
+            "secondary": "#ECA4A9",
+            "shadow_base": "#751D23"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "hospital",
+        "inspiration": "Hospital building block with a cross and flat roof line.",
+        "colors": {
+          "body_main": "#EB616B",
+          "accent": "#C15058",
+          "details": {
+            "secondary": "#F6B8BC",
+            "shadow_base": "#81353B"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      }
+    ]
+  }
+}

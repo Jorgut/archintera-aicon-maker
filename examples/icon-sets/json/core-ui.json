@@ -1,0 +1,256 @@
+{
+  "icon_set": {
+    "name": "AICON 通用界面 Core UI",
+    "shared": {
+      "style": "flat 3D",
+      "perspective": "front-facing, orthographic",
+      "centered": true,
+      "scale": 0.75,
+      "background": {
+        "color": "transparent",
+        "type": "transparent",
+        "gradient": false,
+        "padding": "medium"
+      },
+      "dimensions": {
+        "canvas_width": 1024,
+        "canvas_height": 1024,
+        "icon_width_ratio": 0.75,
+        "icon_height_ratio": 0.75
+      },
+      "lighting": {
+        "type": "soft directional",
+        "direction": "top-right",
+        "shadow": {
+          "enabled": true,
+          "type": "soft",
+          "opacity": 0.2,
+          "angle": 45
+        }
+      },
+      "materials": {
+        "body": "matte molded resin",
+        "accent": "satin molded resin",
+        "secondary": "satin molded resin bevel"
+      }
+    },
+    "icons": [
+      {
+        "type": "home",
+        "inspiration": "House outline with pitched roof and centered door.",
+        "colors": {
+          "body_main": "#2B2D42",
+          "accent": "#232536",
+          "details": {
+            "secondary": "#A0A0AA",
+            "shadow_base": "#181924"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "search",
+        "inspiration": "Magnifying glass with a diagonal handle.",
+        "colors": {
+          "body_main": "#444659",
+          "accent": "#383949",
+          "details": {
+            "secondary": "#ABACB4",
+            "shadow_base": "#252631"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "settings",
+        "inspiration": "Eight-tooth gear with a center hole.",
+        "colors": {
+          "body_main": "#28293D",
+          "accent": "#212232",
+          "details": {
+            "secondary": "#9E9FA8",
+            "shadow_base": "#161722"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "bell",
+        "inspiration": "Notification bell with clapper and top stem.",
+        "colors": {
+          "body_main": "#555768",
+          "accent": "#464755",
+          "details": {
+            "secondary": "#B2B3BB",
+            "shadow_base": "#2F3039"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "user",
+        "inspiration": "Person with round head and shoulder arc.",
+        "colors": {
+          "body_main": "#2B2D42",
+          "accent": "#232536",
+          "details": {
+            "secondary": "#A0A0AA",
+            "shadow_base": "#181924"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "heart",
+        "inspiration": "Classic heart outline.",
+        "colors": {
+          "body_main": "#444659",
+          "accent": "#383949",
+          "details": {
+            "secondary": "#ABACB4",
+            "shadow_base": "#252631"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "calendar",
+        "inspiration": "Calendar page with header band, two hangers and date dots.",
+        "colors": {
+          "body_main": "#28293D",
+          "accent": "#212232",
+          "details": {
+            "secondary": "#9E9FA8",
+            "shadow_base": "#161722"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "folder",
+        "inspiration": "Folder with a raised tab on the left.",
+        "colors": {
+          "body_main": "#555768",
+          "accent": "#464755",
+          "details": {
+            "secondary": "#B2B3BB",
+            "shadow_base": "#2F3039"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "download",
+        "inspiration": "Down arrow into an open tray.",
+        "colors": {
+          "body_main": "#2B2D42",
+          "accent": "#232536",
+          "details": {
+            "secondary": "#A0A0AA",
+            "shadow_base": "#181924"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "share",
+        "inspiration": "Three share nodes connected by two lines.",
+        "colors": {
+          "body_main": "#444659",
+          "accent": "#383949",
+          "details": {
+            "secondary": "#ABACB4",
+            "shadow_base": "#252631"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "check-circle",
+        "inspiration": "Check mark inside a circle.",
+        "colors": {
+          "body_main": "#28293D",
+          "accent": "#212232",
+          "details": {
+            "secondary": "#9E9FA8",
+            "shadow_base": "#161722"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "edit",
+        "inspiration": "Diagonal pencil with tip line and cap band.",
+        "colors": {
+          "body_main": "#555768",
+          "accent": "#464755",
+          "details": {
+            "secondary": "#B2B3BB",
+            "shadow_base": "#2F3039"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      }
+    ]
+  }
+}

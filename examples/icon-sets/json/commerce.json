@@ -1,0 +1,256 @@
+{
+  "icon_set": {
+    "name": "AICON 商业运营 Commerce",
+    "shared": {
+      "style": "flat 3D",
+      "perspective": "front-facing, orthographic",
+      "centered": true,
+      "scale": 0.75,
+      "background": {
+        "color": "transparent",
+        "type": "transparent",
+        "gradient": false,
+        "padding": "medium"
+      },
+      "dimensions": {
+        "canvas_width": 1024,
+        "canvas_height": 1024,
+        "icon_width_ratio": 0.75,
+        "icon_height_ratio": 0.75
+      },
+      "lighting": {
+        "type": "soft directional",
+        "direction": "top-right",
+        "shadow": {
+          "enabled": true,
+          "type": "soft",
+          "opacity": 0.2,
+          "angle": 45
+        }
+      },
+      "materials": {
+        "body": "matte molded resin",
+        "accent": "satin molded resin",
+        "secondary": "satin molded resin bevel"
+      }
+    },
+    "icons": [
+      {
+        "type": "storefront",
+        "inspiration": "Shopfront with a scalloped awning, two walls and a centered door.",
+        "colors": {
+          "body_main": "#0E9594",
+          "accent": "#0B7A79",
+          "details": {
+            "secondary": "#93CFCF",
+            "shadow_base": "#085251"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "coffee",
+        "inspiration": "Takeaway coffee cup with lid, sleeve line and two wavy steam curls.",
+        "colors": {
+          "body_main": "#2BA2A1",
+          "accent": "#238584",
+          "details": {
+            "secondary": "#A0D5D5",
+            "shadow_base": "#185959"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "bag",
+        "inspiration": "Shopping bag with a semicircular handle.",
+        "colors": {
+          "body_main": "#0D8988",
+          "accent": "#0B7070",
+          "details": {
+            "secondary": "#92CAC9",
+            "shadow_base": "#074B4B"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "chart",
+        "inspiration": "Bar chart with three columns, the tallest highlighted, on L-shaped axes.",
+        "colors": {
+          "body_main": "#3EAAA9",
+          "accent": "#338B8B",
+          "details": {
+            "secondary": "#A8D9D8",
+            "shadow_base": "#225E5D"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "receipt",
+        "inspiration": "Receipt with zigzag bottom edge and two text lines.",
+        "colors": {
+          "body_main": "#0E9594",
+          "accent": "#0B7A79",
+          "details": {
+            "secondary": "#93CFCF",
+            "shadow_base": "#085251"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "tag",
+        "inspiration": "Diagonal price tag with a punched hole near the corner.",
+        "colors": {
+          "body_main": "#2BA2A1",
+          "accent": "#238584",
+          "details": {
+            "secondary": "#A0D5D5",
+            "shadow_base": "#185959"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "footfall",
+        "inspiration": "Two people, front figure larger, representing visitor footfall.",
+        "colors": {
+          "body_main": "#0D8988",
+          "accent": "#0B7070",
+          "details": {
+            "secondary": "#92CAC9",
+            "shadow_base": "#074B4B"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "clock",
+        "inspiration": "Clock face with hour and minute hands.",
+        "colors": {
+          "body_main": "#3EAAA9",
+          "accent": "#338B8B",
+          "details": {
+            "secondary": "#A8D9D8",
+            "shadow_base": "#225E5D"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "card",
+        "inspiration": "Payment card with a top stripe and one short number line.",
+        "colors": {
+          "body_main": "#0E9594",
+          "accent": "#0B7A79",
+          "details": {
+            "secondary": "#93CFCF",
+            "shadow_base": "#085251"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "megaphone",
+        "inspiration": "Megaphone cone with handle and one sound arc.",
+        "colors": {
+          "body_main": "#2BA2A1",
+          "accent": "#238584",
+          "details": {
+            "secondary": "#A0D5D5",
+            "shadow_base": "#185959"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "star",
+        "inspiration": "Five-point rating star.",
+        "colors": {
+          "body_main": "#0D8988",
+          "accent": "#0B7070",
+          "details": {
+            "secondary": "#92CAC9",
+            "shadow_base": "#074B4B"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "site-pin",
+        "inspiration": "Map location pin with a solid center dot.",
+        "colors": {
+          "body_main": "#3EAAA9",
+          "accent": "#338B8B",
+          "details": {
+            "secondary": "#A8D9D8",
+            "shadow_base": "#225E5D"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      }
+    ]
+  }
+}

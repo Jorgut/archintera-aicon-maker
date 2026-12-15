@@ -1,0 +1,256 @@
+{
+  "icon_set": {
+    "name": "AICON 健身 Fitness",
+    "shared": {
+      "style": "flat 3D",
+      "perspective": "front-facing, orthographic",
+      "centered": true,
+      "scale": 0.75,
+      "background": {
+        "color": "transparent",
+        "type": "transparent",
+        "gradient": false,
+        "padding": "medium"
+      },
+      "dimensions": {
+        "canvas_width": 1024,
+        "canvas_height": 1024,
+        "icon_width_ratio": 0.75,
+        "icon_height_ratio": 0.75
+      },
+      "lighting": {
+        "type": "soft directional",
+        "direction": "top-right",
+        "shadow": {
+          "enabled": true,
+          "type": "soft",
+          "opacity": 0.2,
+          "angle": 45
+        }
+      },
+      "materials": {
+        "body": "matte molded resin",
+        "accent": "satin molded resin",
+        "secondary": "satin molded resin bevel"
+      }
+    },
+    "icons": [
+      {
+        "type": "dumbbell",
+        "inspiration": "Dumbbell with two plate blocks and outer caps on a bar.",
+        "colors": {
+          "body_main": "#F4841A",
+          "accent": "#C86C15",
+          "details": {
+            "secondary": "#FAC898",
+            "shadow_base": "#86490E"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "kettlebell",
+        "inspiration": "Kettlebell with arched handle over a round bell body.",
+        "colors": {
+          "body_main": "#F59335",
+          "accent": "#C9792B",
+          "details": {
+            "secondary": "#FACEA4",
+            "shadow_base": "#87511D"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "flame",
+        "inspiration": "Calorie flame with a smaller inner flame.",
+        "colors": {
+          "body_main": "#E07918",
+          "accent": "#B86314",
+          "details": {
+            "secondary": "#F1C397",
+            "shadow_base": "#7B430D"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "stopwatch",
+        "inspiration": "Stopwatch with crown button and two hands.",
+        "colors": {
+          "body_main": "#F69D48",
+          "accent": "#CA813B",
+          "details": {
+            "secondary": "#FBD3AD",
+            "shadow_base": "#875628"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "trophy",
+        "inspiration": "Trophy cup with two handles, stem and base.",
+        "colors": {
+          "body_main": "#F4841A",
+          "accent": "#C86C15",
+          "details": {
+            "secondary": "#FAC898",
+            "shadow_base": "#86490E"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "target",
+        "inspiration": "Concentric target rings with a solid center.",
+        "colors": {
+          "body_main": "#F59335",
+          "accent": "#C9792B",
+          "details": {
+            "secondary": "#FACEA4",
+            "shadow_base": "#87511D"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "heart-rate",
+        "inspiration": "Heart outline with an ECG pulse line across the middle.",
+        "colors": {
+          "body_main": "#E07918",
+          "accent": "#B86314",
+          "details": {
+            "secondary": "#F1C397",
+            "shadow_base": "#7B430D"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "lotus",
+        "inspiration": "Lotus flower with center petal, two side petals and a base curve.",
+        "colors": {
+          "body_main": "#F69D48",
+          "accent": "#CA813B",
+          "details": {
+            "secondary": "#FBD3AD",
+            "shadow_base": "#875628"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "bike",
+        "inspiration": "Bicycle side view with two wheels and triangular frame.",
+        "colors": {
+          "body_main": "#F4841A",
+          "accent": "#C86C15",
+          "details": {
+            "secondary": "#FAC898",
+            "shadow_base": "#86490E"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "waves-swim",
+        "inspiration": "Three swim wave lines with a small sun dot above.",
+        "colors": {
+          "body_main": "#F59335",
+          "accent": "#C9792B",
+          "details": {
+            "secondary": "#FACEA4",
+            "shadow_base": "#87511D"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "medal",
+        "inspiration": "Medal disc with star and two ribbon straps.",
+        "colors": {
+          "body_main": "#E07918",
+          "accent": "#B86314",
+          "details": {
+            "secondary": "#F1C397",
+            "shadow_base": "#7B430D"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "steps",
+        "inspiration": "Two footprints, one upper left and one lower right.",
+        "colors": {
+          "body_main": "#F69D48",
+          "accent": "#CA813B",
+          "details": {
+            "secondary": "#FBD3AD",
+            "shadow_base": "#875628"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      }
+    ]
+  }
+}

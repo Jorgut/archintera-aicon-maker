@@ -1,0 +1,256 @@
+{
+  "icon_set": {
+    "name": "AICON 设计 Design",
+    "shared": {
+      "style": "flat 3D",
+      "perspective": "front-facing, orthographic",
+      "centered": true,
+      "scale": 0.75,
+      "background": {
+        "color": "transparent",
+        "type": "transparent",
+        "gradient": false,
+        "padding": "medium"
+      },
+      "dimensions": {
+        "canvas_width": 1024,
+        "canvas_height": 1024,
+        "icon_width_ratio": 0.75,
+        "icon_height_ratio": 0.75
+      },
+      "lighting": {
+        "type": "soft directional",
+        "direction": "top-right",
+        "shadow": {
+          "enabled": true,
+          "type": "soft",
+          "opacity": 0.2,
+          "angle": 45
+        }
+      },
+      "materials": {
+        "body": "matte molded resin",
+        "accent": "satin molded resin",
+        "secondary": "satin molded resin bevel"
+      }
+    },
+    "icons": [
+      {
+        "type": "pen-tool",
+        "inspiration": "Pen tool nib diamond with center hole and slit.",
+        "colors": {
+          "body_main": "#C2187A",
+          "accent": "#9F1464",
+          "details": {
+            "secondary": "#E497C3",
+            "shadow_base": "#6B0D43"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "palette",
+        "inspiration": "Artist palette blob with four paint dots.",
+        "colors": {
+          "body_main": "#C9348A",
+          "accent": "#A52B71",
+          "details": {
+            "secondary": "#E7A4CA",
+            "shadow_base": "#6F1D4C"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "type",
+        "inspiration": "Capital T letterform with top bar and foot serif line.",
+        "colors": {
+          "body_main": "#B21670",
+          "accent": "#92125C",
+          "details": {
+            "secondary": "#DC96BF",
+            "shadow_base": "#620C3E"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "layout-grid",
+        "inspiration": "Layout frame split into header and two columns.",
+        "colors": {
+          "body_main": "#CE4695",
+          "accent": "#A9397A",
+          "details": {
+            "secondary": "#E9ACCF",
+            "shadow_base": "#712652"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "crop",
+        "inspiration": "Two overlapping crop corner brackets.",
+        "colors": {
+          "body_main": "#C2187A",
+          "accent": "#9F1464",
+          "details": {
+            "secondary": "#E497C3",
+            "shadow_base": "#6B0D43"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "eyedropper",
+        "inspiration": "Diagonal eyedropper pipette with cap band.",
+        "colors": {
+          "body_main": "#C9348A",
+          "accent": "#A52B71",
+          "details": {
+            "secondary": "#E7A4CA",
+            "shadow_base": "#6F1D4C"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "brush",
+        "inspiration": "Paint brush handle with a curved bristle tip.",
+        "colors": {
+          "body_main": "#B21670",
+          "accent": "#92125C",
+          "details": {
+            "secondary": "#DC96BF",
+            "shadow_base": "#620C3E"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "shapes",
+        "inspiration": "Circle, square and triangle basic shapes overlapping.",
+        "colors": {
+          "body_main": "#CE4695",
+          "accent": "#A9397A",
+          "details": {
+            "secondary": "#E9ACCF",
+            "shadow_base": "#712652"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "image",
+        "inspiration": "Picture frame with sun dot and mountain line.",
+        "colors": {
+          "body_main": "#C2187A",
+          "accent": "#9F1464",
+          "details": {
+            "secondary": "#E497C3",
+            "shadow_base": "#6B0D43"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "cursor",
+        "inspiration": "Selection cursor arrow.",
+        "colors": {
+          "body_main": "#C9348A",
+          "accent": "#A52B71",
+          "details": {
+            "secondary": "#E7A4CA",
+            "shadow_base": "#6F1D4C"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "component",
+        "inspiration": "Four component blocks, three squares and one circle.",
+        "colors": {
+          "body_main": "#B21670",
+          "accent": "#92125C",
+          "details": {
+            "secondary": "#DC96BF",
+            "shadow_base": "#620C3E"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "swatches",
+        "inspiration": "Three overlapping color swatch cards fanning upward.",
+        "colors": {
+          "body_main": "#CE4695",
+          "accent": "#A9397A",
+          "details": {
+            "secondary": "#E9ACCF",
+            "shadow_base": "#712652"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      }
+    ]
+  }
+}

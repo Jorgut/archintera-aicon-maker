@@ -1,0 +1,256 @@
+{
+  "icon_set": {
+    "name": "AICON AI Agent / 开发",
+    "shared": {
+      "style": "flat 3D",
+      "perspective": "front-facing, orthographic",
+      "centered": true,
+      "scale": 0.75,
+      "background": {
+        "color": "transparent",
+        "type": "transparent",
+        "gradient": false,
+        "padding": "medium"
+      },
+      "dimensions": {
+        "canvas_width": 1024,
+        "canvas_height": 1024,
+        "icon_width_ratio": 0.75,
+        "icon_height_ratio": 0.75
+      },
+      "lighting": {
+        "type": "soft directional",
+        "direction": "top-right",
+        "shadow": {
+          "enabled": true,
+          "type": "soft",
+          "opacity": 0.2,
+          "angle": 45
+        }
+      },
+      "materials": {
+        "body": "matte molded resin",
+        "accent": "satin molded resin",
+        "secondary": "satin molded resin bevel"
+      }
+    },
+    "icons": [
+      {
+        "type": "bot",
+        "inspiration": "Friendly rounded robot head with antenna, ear caps, dot eyes and a straight mouth.",
+        "colors": {
+          "body_main": "#6C5CE7",
+          "accent": "#594BBD",
+          "details": {
+            "secondary": "#BDB6F4",
+            "shadow_base": "#3B337F"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "sparkles",
+        "inspiration": "Large four-point generation sparkle with one small sparkle at upper right.",
+        "colors": {
+          "body_main": "#7E70EA",
+          "accent": "#675CC0",
+          "details": {
+            "secondary": "#C5BFF6",
+            "shadow_base": "#453E81"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "terminal",
+        "inspiration": "Terminal window with a chevron prompt and one command line.",
+        "colors": {
+          "body_main": "#6355D5",
+          "accent": "#5146AF",
+          "details": {
+            "secondary": "#B9B2EC",
+            "shadow_base": "#362F75"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "code",
+        "inspiration": "Angle brackets with a diagonal slash between them.",
+        "colors": {
+          "body_main": "#897DEC",
+          "accent": "#7067C2",
+          "details": {
+            "secondary": "#CAC4F6",
+            "shadow_base": "#4B4582"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "workflow",
+        "inspiration": "Two rounded workflow nodes connected by one smooth curved arrow.",
+        "colors": {
+          "body_main": "#6C5CE7",
+          "accent": "#594BBD",
+          "details": {
+            "secondary": "#BDB6F4",
+            "shadow_base": "#3B337F"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "database",
+        "inspiration": "Cylinder database with elliptical top and two curved layer lines.",
+        "colors": {
+          "body_main": "#7E70EA",
+          "accent": "#675CC0",
+          "details": {
+            "secondary": "#C5BFF6",
+            "shadow_base": "#453E81"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "chip",
+        "inspiration": "Square processor chip with a small inner core and three pins on each side.",
+        "colors": {
+          "body_main": "#6355D5",
+          "accent": "#5146AF",
+          "details": {
+            "secondary": "#B9B2EC",
+            "shadow_base": "#362F75"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "shield-check",
+        "inspiration": "Shield outline with a clear check mark inside.",
+        "colors": {
+          "body_main": "#897DEC",
+          "accent": "#7067C2",
+          "details": {
+            "secondary": "#CAC4F6",
+            "shadow_base": "#4B4582"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "message",
+        "inspiration": "Rounded speech bubble with three dots and a small tail.",
+        "colors": {
+          "body_main": "#6C5CE7",
+          "accent": "#594BBD",
+          "details": {
+            "secondary": "#BDB6F4",
+            "shadow_base": "#3B337F"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "wand",
+        "inspiration": "Magic wand diagonal with a four-point sparkle at its tip.",
+        "colors": {
+          "body_main": "#7E70EA",
+          "accent": "#675CC0",
+          "details": {
+            "secondary": "#C5BFF6",
+            "shadow_base": "#453E81"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "git-branch",
+        "inspiration": "Version branch diagram with three ring nodes and one curved merge line.",
+        "colors": {
+          "body_main": "#6355D5",
+          "accent": "#5146AF",
+          "details": {
+            "secondary": "#B9B2EC",
+            "shadow_base": "#362F75"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      },
+      {
+        "type": "voice",
+        "inspiration": "Capsule microphone in a U-shaped cradle on a short stand.",
+        "colors": {
+          "body_main": "#897DEC",
+          "accent": "#7067C2",
+          "details": {
+            "secondary": "#CAC4F6",
+            "shadow_base": "#4B4582"
+          }
+        },
+        "details": {
+          "primary_feature": true,
+          "secondary_feature": true,
+          "cord_visible": false,
+          "texture": "Smooth, fine-grain molded resin with a shallow bevel and a soft upper-right edge highlight."
+        }
+      }
+    ]
+  }
+}

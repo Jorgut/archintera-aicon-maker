@@ -1,6 +1,6 @@
 # Aicon Maker by ArchIntera
 
-**Version v0.9.0 · 2026-12-15**
+**Version v1.0.0 · 2026-12-16**
 
 **One icon brief, two deliverables:** editable SVG interface icons — matched to the
 icon library already in your project and audited before delivery — and a reusable
@@ -21,7 +21,7 @@ sh install.sh all        # codex (.agents) + claude (.claude) + cursor (.cursor)
    libraries (Lucide, Heroicons, Radix, Material, Phosphor, Tabler, Iconify) and
    infers your dominant grid, stroke, cap and join from neighbouring SVGs.
    Existing icons are reused; only the missing ones are drawn, to match.
-2. **Draw per size.** 24 px master (2 px stroke) and a separately simplified 16 px
+2. **Draw per size.** 24 px master (1.75 px stroke, duotone accent layer) and a separately simplified 16 px
    variant (1.5 px) — details are removed, not just scaled. `currentColor`,
    transparent cutouts, filled/active states derived from the outline master.
 3. **Audit before delivery.** `python3 tools/icon_audit.py <dir> --gallery gallery.html`
@@ -31,6 +31,29 @@ sh install.sh all        # codex (.agents) + claude (.claude) + cursor (.cursor)
 4. **Same set, rendered.** The JSON Icon Maker turns the confirmed silhouettes into a
    schema-validated `icon` / `icon_set` config — shared canvas, material, light —
    for 3D product artwork. This is the part vector-only skills do not have.
+
+
+## Icon sets v2 — seven domains, dual track
+
+84 production icons in seven sets — spatial, ai-agent, commerce, core-ui,
+medical, fitness, design — each shipped twice from one silhouette source:
+
+- **SVG track** ([`examples/icon-sets/svg-outline`](examples/icon-sets/svg-outline) +
+  [`svg-duotone`](examples/icon-sets/svg-duotone)): 24 grid, 1.75 stroke, round
+  cap/join, 20 live area, `currentColor`. Outline for toolbars, duotone
+  (accent fill at 14%) for cards and empty states.
+- **JSON track** ([`examples/icon-sets/json`](examples/icon-sets/json)): the same
+  sets as schema-validated `icon_set` configs — flat 3D, matte molded resin,
+  top-right soft light — for app icons and marketing art.
+
+The system is specified in [`docs/icon-design-spec.md`](docs/icon-design-spec.md)
+(grid, keylines, optical centering, QA gates, iteration loop) and every rejected
+draft is logged in [`docs/qa-log.md`](docs/qa-log.md). Regenerate and verify:
+
+```sh
+python3 tools/build_icon_sets.py   # rebuild SVG + JSON + sheets from primitives
+python3 tools/qa_icon_sets.py      # schema + render + ink + duplicate gates
+```
 
 ## Case: NITELAH
 
