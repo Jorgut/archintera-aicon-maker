@@ -17,7 +17,7 @@
     "shortDescription": "可编辑 SVG 与图标 JSON"
   },
   "name": "gpt-11545649854ec7d70aecaf18919fac04",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "生成可编辑 SVG 界面图标和可校验的图标出图 JSON。",
   "author": {
     "name": "@Jorgutyn"

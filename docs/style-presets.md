@@ -52,7 +52,7 @@ padding — so sets stay comparable across styles.
                  "secondary": "dark glassy core" } }
 ```
 
-### clay-pastel
+### clay-pastel (verified: commerce set)
 ```json
 { "style": "soft clay", "perspective": "front-facing, orthographic", "centered": true,
   "scale": 0.75,
@@ -64,7 +64,7 @@ padding — so sets stay comparable across styles.
                  "secondary": "hand-rolled clay edge" } }
 ```
 
-### blueprint-iso
+### blueprint-iso (verified: spatial set)
 ```json
 { "style": "blueprint isometric", "perspective": "isometric", "centered": true,
   "scale": 0.75,
@@ -75,6 +75,21 @@ padding — so sets stay comparable across styles.
   "materials": { "body": "white blueprint line", "accent": "pale cyan dimension line",
                  "secondary": "hatched blueprint fill" } }
 ```
+
+## Spec compliance (every preset, no exceptions)
+
+Presets change material only. They inherit the full icon design spec
+(`docs/icon-design-spec.md`):
+- Same silhouettes and semantics as the SVG set — a compass stays a compass
+  dial, never a drawing compass; semantic drift fails QA.
+- 24-grid proportions: icon occupies ~75% of canvas (scale 0.75), centered,
+  optical size matched across the set, nothing clipped at the frame.
+- One light direction (top-right), one material, one palette family per set.
+- No text, labels, numbers or watermarks inside icons.
+- Sample sheet QA before a preset ships: 12/12 present, semantics match the
+  SVG names, consistent size/material/light, generous padding.
+- Cutouts: sample sheets are sliced into per-icon transparent PNGs for
+  direct use; the JSON remains the source of truth for regeneration.
 
 ## Rules
 - Never mix presets inside one set. One set, one material, one light.
