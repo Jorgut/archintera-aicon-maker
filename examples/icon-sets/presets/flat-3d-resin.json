@@ -1,0 +1,36 @@
+{
+  "preset": "flat-3d-resin",
+  "shared": {
+    "style": "flat 3D",
+    "perspective": "front-facing, orthographic",
+    "centered": true,
+    "scale": 0.75,
+    "background": {
+      "color": "transparent",
+      "type": "transparent",
+      "gradient": false,
+      "padding": "medium"
+    },
+    "dimensions": {
+      "canvas_width": 1024,
+      "canvas_height": 1024,
+      "icon_width_ratio": 0.75,
+      "icon_height_ratio": 0.75
+    },
+    "lighting": {
+      "type": "soft directional",
+      "direction": "top-right",
+      "shadow": {
+        "enabled": true,
+        "type": "soft",
+        "opacity": 0.2,
+        "angle": 45
+      }
+    },
+    "materials": {
+      "body": "matte molded resin",
+      "accent": "satin molded resin",
+      "secondary": "satin molded resin bevel"
+    }
+  }
+}

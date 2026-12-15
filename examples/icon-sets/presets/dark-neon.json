@@ -1,0 +1,36 @@
+{
+  "preset": "dark-neon",
+  "shared": {
+    "style": "dark neon line",
+    "perspective": "front-facing, orthographic",
+    "centered": true,
+    "scale": 0.75,
+    "background": {
+      "color": "#0B0B18",
+      "type": "solid",
+      "gradient": false,
+      "padding": "medium"
+    },
+    "dimensions": {
+      "canvas_width": 1024,
+      "canvas_height": 1024,
+      "icon_width_ratio": 0.75,
+      "icon_height_ratio": 0.75
+    },
+    "lighting": {
+      "type": "emissive glow",
+      "direction": "top-right",
+      "shadow": {
+        "enabled": true,
+        "type": "soft",
+        "opacity": 0.3,
+        "angle": 90
+      }
+    },
+    "materials": {
+      "body": "glowing neon tube",
+      "accent": "cyan neon accent",
+      "secondary": "dark glassy core"
+    }
+  }
+}

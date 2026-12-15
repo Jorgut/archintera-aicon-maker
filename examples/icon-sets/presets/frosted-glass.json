@@ -1,0 +1,36 @@
+{
+  "preset": "frosted-glass",
+  "shared": {
+    "style": "frosted glass",
+    "perspective": "front-facing, orthographic",
+    "centered": true,
+    "scale": 0.75,
+    "background": {
+      "color": "#F6E8DD",
+      "type": "gradient",
+      "gradient": true,
+      "padding": "medium"
+    },
+    "dimensions": {
+      "canvas_width": 1024,
+      "canvas_height": 1024,
+      "icon_width_ratio": 0.75,
+      "icon_height_ratio": 0.75
+    },
+    "lighting": {
+      "type": "soft directional",
+      "direction": "top-right",
+      "shadow": {
+        "enabled": true,
+        "type": "soft",
+        "opacity": 0.15,
+        "angle": 45
+      }
+    },
+    "materials": {
+      "body": "translucent frosted glass",
+      "accent": "warm inner glow",
+      "secondary": "polished glass bevel"
+    }
+  }
+}

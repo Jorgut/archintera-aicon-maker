@@ -1,0 +1,36 @@
+{
+  "preset": "blueprint-iso",
+  "shared": {
+    "style": "blueprint isometric",
+    "perspective": "isometric",
+    "centered": true,
+    "scale": 0.75,
+    "background": {
+      "color": "#14467C",
+      "type": "solid",
+      "gradient": false,
+      "padding": "medium"
+    },
+    "dimensions": {
+      "canvas_width": 1024,
+      "canvas_height": 1024,
+      "icon_width_ratio": 0.75,
+      "icon_height_ratio": 0.75
+    },
+    "lighting": {
+      "type": "flat",
+      "direction": "top-right",
+      "shadow": {
+        "enabled": false,
+        "type": "soft",
+        "opacity": 0.0,
+        "angle": 45
+      }
+    },
+    "materials": {
+      "body": "white blueprint line",
+      "accent": "pale cyan dimension line",
+      "secondary": "hatched blueprint fill"
+    }
+  }
+}
